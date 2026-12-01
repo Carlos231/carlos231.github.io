@@ -12,7 +12,9 @@ import json, os, re, sys
 
 root = sys.argv[1].rstrip('/')
 G = '/apps/golf-caddie/guides/'
-pages = [os.path.join(d, f) for d, _, fs in os.walk(root) for f in fs if f.endswith('.html')]
+# google<token>.html is Search Console's ownership file, not a page, so it's skipped.
+pages = [os.path.join(d, f) for d, _, fs in os.walk(root) for f in fs
+         if f.endswith('.html') and not re.fullmatch(r'google[0-9a-f]+\.html', f)]
 if not pages:
     print('FAIL: no HTML pages found in', root, '(did the build fail?)')
     sys.exit(1)

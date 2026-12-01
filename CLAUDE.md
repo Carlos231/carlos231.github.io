@@ -48,4 +48,4 @@ These must never be published. Keep them in `exclude:` in `_config.yml` (dot-fol
 ## Checks
 - `.github/workflows/seo-checks.yml`: Lighthouse (report only) + lychee link check on push to `main` and weekly.
 - `.github/workflows/indexnow.yml`: pings IndexNow after each Pages deploy. The key file `305d6e064dde2291b2514a6ca5c7d4c7.txt` must stay published.
-- `BingSiteAuth.xml` (repo root) verifies the site in Bing Webmaster Tools and must stay published. The home page's `google-site-verification` meta tag does the same for Google Search Console; keep it in `index.html`.
+- `BingSiteAuth.xml` (repo root) verifies the site in Bing Webmaster Tools and must stay published. `googlef4a18f4c84e5ac56.html` (repo root, added 2026-11-30) does the same for Google Search Console (the owner's new email) and must stay published. The old `google-site-verification` meta tag was removed from `index.html` on 2026-11-30 when ownership moved.
