@@ -1,7 +1,7 @@
 ---
 title: "Golf Caddie vs 18Birdies: do you need to switch?"
-html_title: "18Birdies Alternative for Simple Scoring | Golf Caddie"
-description: "Golf Caddie vs 18Birdies, checked November 2026: what 18Birdies gives you free, what Premium costs, privacy labels, and when a scorecard-only app fits better."
+html_title: "18Birdies Alternative: Premium vs Pay Once | Golf Caddie"
+description: "18Birdies alternative, checked November 2026: what the free app covers, what Premium costs a year, and when a pay-once scorecard without an account fits."
 permalink: /apps/golf-caddie/guides/golf-caddie-vs-18birdies/
 image: /assets/og/golf-caddie-vs-18birdies.png
 date: 2026-11-02
@@ -100,4 +100,4 @@ How long your watch lasts still depends on your model, its battery health, and w
 
 Choose 18Birdies if you want free GPS, handicap tracking, group scoring, or a golf community. Choose {{ gc.short_name }} if you only want your own scorecard, with no account and no GPS, and like scoring by voice or from the Lock Screen. The iPhone scorecard is free, and Pro is a one-time ${{ gc.pricing.pro_price }} (US price).
 
-Comparing other apps too? See [{{ gc.short_name }} vs TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), where watch scoring is a paid feature.
+Comparing other apps too? See [{{ gc.short_name }} vs TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), where watch scoring is a paid feature, or [{{ gc.short_name }} vs Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), another app with free GPS.

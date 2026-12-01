@@ -126,6 +126,15 @@
       margin: 0 0 32px;
     }
 
+    /* Wide Markdown tables scroll inside their own box on phones instead of the whole page
+       (same pattern as .table-scroll on the app page). The layout wraps each table. */
+    .table-scroll {
+      overflow-x: auto;
+      margin: 0 0 32px;
+    }
+
+    .table-scroll table { margin: 0; }
+
     caption {
       text-align: left;
       font-weight: 600;
@@ -253,7 +262,7 @@
       </table>
       {%- endif %}
 
-      {{ content }}
+      {{ content | replace: '<table>', '<div class="table-scroll"><table>' | replace: '</table>', '</table></div>' }}
 
       {%- if page.faq %}
 

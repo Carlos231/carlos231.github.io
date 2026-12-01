@@ -50,7 +50,7 @@ The commit hook says "v<version> is live on the App Store" once it's time. Last 
 
 - New pages are back on: up to three a week, ranked by download intent in [content-backlog.md](../content-backlog.md), each built from the guide template and checked with [marketing/tools/](tools/README.md).
 - Each week: post or reply once from [backlink-drafts.md](backlink-drafts.md), and note it in [seo-tracking.md](seo-tracking.md).
-- Every two weeks: run the checks in seo-tracking.md ("After the landing redesign"). First check: 2026-11-28.
+- Every two weeks: run the checks in seo-tracking.md ("After the landing redesign"). First check done 2026-11-30. Claude now pulls Search Console itself during "Run the weekly", through StoRank (`../storank`, `seo-collect` and `seo-brief`), so you only paste GoatCounter numbers.
 - Social posts stay off until you decide to start posting.
 - Open `TODO(owner)` items: `grep -rn "TODO(owner)" .`
 
@@ -64,7 +64,7 @@ The commit hook says "v<version> is live on the App Store" once it's time. Last 
 ## Monthly (first Monday)
 
 - [ ] Run the 15 prompts in [ai-visibility.md](ai-visibility.md) and fill in the month's table.
-- [ ] Search Console → Performance (last 28 days): note queries with impressions. Queries at positions 8–20 are the quickest wins. Tell Claude: **"Here are this month's Search Console queries, update the backlog"**.
+- [ ] Search Console: nothing to paste. The weekly run reads it through StoRank's brief. Do check Search Console → Indexing → Pages and Sitemaps yourself; StoRank's account is read-only, so resubmitting the sitemap and requesting indexing stay with you.
 - [ ] Bing Webmaster Tools: check for crawl errors.
 
 ## Quarterly
