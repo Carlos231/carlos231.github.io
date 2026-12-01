@@ -1,7 +1,7 @@
 ---
 title: "Golf Caddie vs Hole19: GPS and a golf network, or just a scorecard?"
-html_title: "Hole19 Alternative: Scorecard Only, Pay Once | Golf Caddie"
-description: "Golf Caddie vs Hole19, checked November 2026: what Hole19 gives you free, what Premium adds, Apple Watch scoring, and when a scorecard-only app fits better."
+html_title: "Hole19 Alternative: Premium Cost vs Pay Once | Golf Caddie"
+description: "Hole19 alternative, checked November 2026: what the free app covers, what Premium costs, Apple Watch scoring, and when a pay-once scorecard fits better."
 permalink: /apps/golf-caddie/guides/golf-caddie-vs-hole19/
 image: /assets/og/golf-caddie-vs-hole19.png
 date: 2026-11-16

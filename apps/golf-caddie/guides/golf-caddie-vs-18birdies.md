@@ -1,7 +1,7 @@
 ---
 title: "Golf Caddie vs 18Birdies: do you need to switch?"
-html_title: "18Birdies Alternative for Simple Scoring | Golf Caddie"
-description: "Golf Caddie vs 18Birdies, checked November 2026: what 18Birdies gives you free, what Premium costs, privacy labels, and when a scorecard-only app fits better."
+html_title: "18Birdies Alternative: Premium vs Pay Once | Golf Caddie"
+description: "18Birdies alternative, checked November 2026: what the free app covers, what Premium costs a year, and when a pay-once scorecard without an account fits."
 permalink: /apps/golf-caddie/guides/golf-caddie-vs-18birdies/
 image: /assets/og/golf-caddie-vs-18birdies.png
 date: 2026-11-02

@@ -1,18 +1,18 @@
 ---
 title: "What golf apps cost in 2026, and how to keep score without a subscription"
-html_title: "Golf App Prices Compared (2026): Free vs Paid | Golf Caddie"
-description: "Golf app prices checked November 2026: TheGrint, Golfshot, 18Birdies, and Arccos cost $59.99 to $199.99 a year. Golf Caddie is free with a one-time Pro upgrade."
+html_title: "Golf App Prices 2026: What's Worth Paying For | Golf Caddie"
+description: "Golf app prices checked November 2026: what TheGrint, Golfshot, 18Birdies, and Arccos cost a year, which paid features are worth it, and a pay-once option."
 permalink: /apps/golf-caddie/guides/golf-app-prices-compared/
 image: /assets/og/golf-app-prices-compared.png
 date: 2026-11-08
-last_modified_at: 2026-11-16
+last_modified_at: 2026-11-30
 
 answer: >-
-  As of November 2026, the big golf apps charge $59.99 to $99.99 a year in
-  the US for their paid tiers: TheGrint Pro $59.99, Golfshot Pro $79.99, and
-  18Birdies Premium $99.99. Arccos is $199.99 a year after its first year.
-  Golf Caddie is a free scorecard with a one-time Pro upgrade and no
-  subscription.
+  As of November 2026, the big golf apps' paid tiers cost $59.99 to $99.99 a
+  year in the US; Arccos is $199.99 after its first year. They're worth it if
+  you'll use what they add, like shot tracking, Strokes Gained, or green maps,
+  every round. If you mainly keep score, a free tier or Golf Caddie's
+  one-time Pro covers it.
 
 faq:
   - q: "What's the cheapest way to keep score on Apple Watch?"
