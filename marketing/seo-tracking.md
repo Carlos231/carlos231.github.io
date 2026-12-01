@@ -42,7 +42,7 @@ Also inspect the old URL `/apps/golf-caddie/guides/apple-watch-golf-without-ipho
 
 | What | Where | Baseline (2026-11-08 to 11-14) | Looking for |
 |---|---|---|---|
-| Pages indexed vs "Crawled - currently not indexed" | Search Console → Indexing → Pages | Owner: most pages not indexed. TODO(owner): record the two counts on deploy day | Indexed count rising; the five URLs above indexed |
+| Pages indexed vs "Crawled - currently not indexed" | Search Console → Indexing → Pages, or URL Inspection per page | Owner: most pages not indexed. 2026-11-30 (URL Inspection API): 18 of 24 sitemap URLs indexed, 5 unknown to Google, 1 crawled but not indexed | Indexed count rising; the five URLs above indexed |
 | Impressions and clicks per page | Search Console → Performance → Pages | About 80 impressions and 2 clicks in 3 months | Home page showing for "stroke counter" and "putt counter" queries; app page for "scorecard" and "apple watch" queries, without the two swapping |
 | Taps on App Store links per page | GoatCounter events (`app-store-*`), once `goatcounter_code` is set | None (no analytics before) | Which page and which button placement gets taps; tap rate per page view |
 | Downloads from the site | App Store Connect → Analytics → Acquisition → Campaigns (`Website`, `Guides`) | "Not Enough Data" | Either campaign passing Apple's 5-download threshold |
@@ -89,3 +89,49 @@ No clicks on these queries in that window. Notes for the 11-28 check:
 - The long question-style queries read like the follow-up searches AI answers run. The site shows for them because the guides answer questions under question headings.
 - "what features justify paying for a premium golf scoring app?" at position 4 with 23 impressions is the first striking-distance query with real volume. Find which page ranks (Performance → Pages with that query filtered) before changing anything; the no-subscription guide's "When is a golf app subscription worth paying for?" section is the likely one.
 - "caddie hq alternatives" and "scoring zone alternatives" are searches for alternatives to other apps. Check what those apps are before adding either as a topic.
+
+## Progress check, 2026-11-30 (planned for 11-28)
+
+Search Console data now comes from StoRank (`../storank`): `seo-collect` and `seo-brief` for the site `golf-caddie-site`, with the service account key loaded as in its `scripts/weekly.sh`. The brief is `../storank/reports/seo-brief-golf-caddie-site.md`, and StoRank's `seo-weekly` skill decides the fixes (report: `../storank/reports/seo-golf-caddie-site-2026-11-30.md`). The two-week tables below come from the same Search Console property; indexing is from URL Inspection. GoatCounter is private, so its numbers still come from the owner.
+
+**StoRank brief (28 days to 2026-11-27):** 17 clicks, 1,614 impressions, average position 10.7, 72 queries in the top 10 (2026-11-17 brief: 4 clicks, 374 impressions, 18 queries in the top 10).
+
+**Totals:** Nov 15–29: **1,627 impressions, 19 clicks**. Nov 1–14: 338 impressions, 3 clicks. Daily impressions went from 3–23 in early November to 155–197 a day on Nov 26–29. Devices: mobile 1,016, desktop 586, tablet 25. Countries: US 945, Canada 99, UK 87, Australia 77.
+
+| Page (Nov 15–29) | Impressions | Clicks | Position | Nov 1–14 |
+|---|---|---|---|---|
+| /guides/golf-app-prices-compared/ | 659 | 8 | 7.4 | 193 / 0 |
+| /guides/golf-scorecard-circles-and-squares/ (live 11-25) | 249 | 3 | 4.6 | new |
+| /guides/golf-caddie-vs-18birdies/ | 154 | 1 | 8.6 | 48 / 0 |
+| /guides/golf-caddie-vs-hole19/ (live 11-17) | 131 | 1 | 6.8 | new |
+| /guides/golf-caddie-vs-arccos/ | 110 | 0 | 9.6 | 19 / 0 |
+| /guides/how-to-track-putts/ | 64 | 0 | 10.3 | 32 / 1 |
+| /guides/golf-caddie-vs-thegrint/ | 53 | 1 | 9.0 | 0 |
+| /guides/how-to-find-your-club-distances/ | 51 | 0 | 24.6 | 4 / 0 |
+| /guides/export-golf-scores-spreadsheet/ (live 11-25) | 40 | 0 | 12.8 | new |
+| / (home) | 32 | 0 | 5.1 | 7 / 0 |
+| Lock Screen, no subscription, 9 holes, Golfshot, no account, Siri, keep score | 1–23 each | 0–2 each | 5–10 | |
+| /apps/golf-caddie/ (app page) | 0 | 0 | | 4 / 0 |
+
+**The premium query:** "what features justify paying for a premium golf scoring app?" ranks on the **prices guide**: 33 impressions at position 4.6, plus 4 more for the "in 2026" variant at 3.8, 0 clicks. The same page sits at position 1 for "which golf apps let me try advanced features before subscribing?" (5 impressions). Starting point: page 659 impressions, 8 clicks, position 7.4 (Nov 15–29); StoRank's 28-day figures: 768 impressions, 0.8% CTR at position 7. StoRank's `seo-weekly` flagged it as both striking distance and under-earning, so on 2026-11-30 its title, meta description, and answer box changed (logged as pending in StoRank). StoRank's 2026-11-30 run also changed the titles and meta descriptions of the 18Birdies and Hole19 comparisons. Judge all three from the StoRank brief on about 2026-12-28.
+
+**Other queries worth watching:** 18Birdies cost searches ("18birdies cost", "how much is 18 birdies premium", "18birdies free vs premium", "18birdies price" with 1 click) land on the prices guide rather than the 18Birdies comparison. Watch for the two pages swapping; if they do, add a short price answer near the top of the 18Birdies page that links to the prices guide. "arccos alternative" sits at position 19, "thegrint alternative" at 7. "caddie hq alternatives" (22 impressions, position 7.2) and "golf streaming platforms" are off-topic matches.
+
+**Indexing (URL Inspection API, 2026-11-30):** 18 of 24 sitemap URLs indexed.
+- Never crawled ("URL is unknown to Google"): `/apps/golf-caddie/help/`, `/apps/golf-caddie/guides/`, `/guides/apple-watch-golf-scorecard-without-gps/` (holds the merged without-iPhone content), `/guides/apple-watch-battery-golf-round/`, `/guides/apple-watch-golf-workout/`.
+- Crawled, not indexed: `/guides/golf-scorecard-app-no-account/` (last crawl 2026-10-30).
+- Indexed but stale: the app page `/apps/golf-caddie/` was last crawled 2026-10-28, before the redesign, which fits its zero impressions. Home last crawled 2026-11-15.
+- Sitemap: submitted 2026-11-09 and still **pending** three weeks later (0 errors). The live sitemap lists all 24 URLs. Google has been finding pages through links only.
+
+**Owner actions from this check:** resubmit the sitemap (Search Console → Sitemaps), then request indexing once each, in this order: the app page, the without-GPS guide, the guides index, the help page, the workout guide, the battery guide, the no-account guide. Request the three 2026-11-30 guides after they deploy.
+
+**Read:** impressions grew about five times after the redesign and new pages, but mostly on comparison and cost pages and one scoring-basics guide. The app page and the Apple Watch guides, which carry the strongest download intent, aren't in Google's index yet. Getting them crawled matters more this week than another new page.
+
+## New guides, 2026-11-30 (branch `weekly-2026-11-30`)
+
+Golf Caddie vs Birdie, golf scorecard app with no ads, and Golf Caddie vs Golf Pad. After deploy, request indexing once each:
+1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-birdie/`
+2. `https://carlos231.github.io/apps/golf-caddie/guides/golf-scorecard-app-no-ads/`
+3. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/`
+
+Search Console limits indexing requests per day. Do the seven above first; if it says you've reached the quota, do these three the next day.
