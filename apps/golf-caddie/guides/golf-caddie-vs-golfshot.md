@@ -83,7 +83,7 @@ When the score is all you want from a golf app. {{ gc.short_name }} opens straig
 
 Scoring on iPhone is free with unlimited rounds, and Pro is a one-time ${{ gc.pricing.pro_price }} for the Apple Watch app, Siri, and the Lock Screen. See [what's free and what Pro adds]({{ gc.urls.page }}#pricing).
 
-{{ gc.short_name }} has no ads, not in the free version and not as a reason to upgrade.
+{{ gc.short_name }} [has no ads](/apps/golf-caddie/guides/golf-scorecard-app-no-ads/), not in the free version and not as a reason to upgrade.
 
 {% include screenshot.html file="05-quick-start" alt="Golf Caddie Quick Start sheet on iPhone with buttons for 18 Holes, Front 9, and Back 9, with no sign-in screen" caption="Golf Caddie opens straight to Quick Start. There's no sign-up screen." %}
 
@@ -103,6 +103,6 @@ If your watch is older, or your battery health has dropped, that difference matt
 
 Stay with Golfshot if you use its GPS yardages, automatic shot tracking, Strokes Gained, or GHIN posting. Choose {{ gc.short_name }} if you only want your score, with no ads, no account, no GPS, and one payment instead of a yearly plan. Try {{ gc.short_name }} Pro free for {{ gc.pricing.trial_days }} days: there's nothing to cancel.
 
-Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), or [Arccos](/apps/golf-caddie/guides/golf-caddie-vs-arccos/).
+Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Arccos](/apps/golf-caddie/guides/golf-caddie-vs-arccos/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/), another scorecard-only app.
 
 <small>Sources, checked November 8, 2026 (US): Golfshot's [get Pro](https://golfshot.com/get-pro) and [facts](https://golfshot.com/facts-about-golfshot) pages, its blog post ["Do you need a golf watch, or just a golf app?"](https://golfshot.com/blog/do-you-need-a-golf-watch-or-just-a-golf-app) (October 8, 2026), and its [US App Store listing](https://apps.apple.com/us/app/golfshot-golf-gps-range-finder/id622851626). Prices change, so check before you buy.</small>

@@ -78,7 +78,7 @@ If you want an app to tell you which club to hit, Hole19 can. {{ gc.short_name }
 
 ## When is {{ gc.short_name }} the better fit?
 
-When you want a scorecard and nothing around it. {{ gc.short_name }} opens straight to Quick Start, with no account, no ads, no feed, and no AI features. You tap strokes, putts, and penalties and see your score vs par, on iPhone, on your wrist, by voice with Siri, or [from the Lock Screen](/apps/golf-caddie/guides/golf-scorecard-lock-screen/).
+When you want a scorecard and nothing around it. {{ gc.short_name }} opens straight to Quick Start, with no account, [no ads](/apps/golf-caddie/guides/golf-scorecard-app-no-ads/), no feed, and no AI features. You tap strokes, putts, and penalties and see your score vs par, on iPhone, on your wrist, by voice with Siri, or [from the Lock Screen](/apps/golf-caddie/guides/golf-scorecard-lock-screen/).
 
 It also runs on iOS {{ gc.min_ios }} or later, while Hole19's listing asks for iOS 18.0 or later. If your iPhone can't update to iOS 18, that decides it.
 
@@ -88,6 +88,6 @@ It also runs on iOS {{ gc.min_ios }} or later, while Hole19's listing asks for i
 
 Stay with Hole19 if you use its GPS distances, course previews, or social features, or want shot tracking and an AI caddie. Choose {{ gc.short_name }} if you keep your own score, want full scoring on Apple Watch without a yearly plan, and prefer an app with no feed and no account.
 
-Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), or [Arccos](/apps/golf-caddie/guides/golf-caddie-vs-arccos/).
+Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Arccos](/apps/golf-caddie/guides/golf-caddie-vs-arccos/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/), another scorecard-only app.
 
 <small>Sources, checked November 16, 2026: Hole19's [home page](https://www.hole19golf.com/), [Premium page](https://www.hole19golf.com/premium), [Apple devices page](https://www.hole19golf.com/hole19/devices/apple), and [US App Store listing](https://apps.apple.com/us/app/hole19-golf-gps-range-finder/id794462227). Hole19's website shows prices in euros; US prices were not listed there. Prices and plans change, so check before you buy.</small>

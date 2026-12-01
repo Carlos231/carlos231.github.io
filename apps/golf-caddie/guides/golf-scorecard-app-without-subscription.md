@@ -87,6 +87,7 @@ A quick checklist:
 2. **Upgrade screen:** does it say "auto-renews," "per month," or "per year"?
 3. **Free trial:** does it ask for payment details before it starts?
 4. **What stays free:** can you keep scoring if you never pay?
+5. **Ads:** does the age rating say "Contains: Advertising"? Here's [how to check a golf app for ads](/apps/golf-caddie/guides/golf-scorecard-app-no-ads/).
 
 ## When is a golf app subscription worth paying for?
 
