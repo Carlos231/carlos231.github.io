@@ -106,7 +106,7 @@ These assume the export starts in cell A1, so the columns run from A (`date`) to
 
 Change the date, course, and hole number to your own. The date has to match the way your spreadsheet shows the `date` column.
 
-For trends, a pivot table does the rest: rows by `course` and `hole`, values as the average of `hole_vs_par`. The holes with the highest average are the ones costing you the most. For what to look for in putting numbers, see [how to track putts](/apps/golf-caddie/guides/how-to-track-putts/).
+For trends, a pivot table does the rest: rows by `course` and `hole`, values as the average of `hole_vs_par`. The holes with the highest average are the ones costing you the most. For what to look for in putting numbers, see [how to track putts](/apps/golf-caddie/guides/how-to-track-putts/). Playing Stableford? One formula turns `hole_vs_par` into points: see [Stableford scoring explained](/apps/golf-caddie/guides/stableford-scoring-explained/).
 
 ## Can an AI assistant analyze your golf rounds?
 

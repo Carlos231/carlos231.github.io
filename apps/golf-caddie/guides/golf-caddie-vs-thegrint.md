@@ -71,7 +71,7 @@ So with TheGrint, scoring from your wrist costs $59.99 a year (US, as of Novembe
 
 ## What does TheGrint do that {{ gc.short_name }} doesn't?
 
-A lot. TheGrint is a full golf platform: GPS yardages on 40,000+ courses, USGA Handicap IDs in the US (it's a licensed data affiliate of the USGA), live leaderboards, side games like skins and Stableford, a scorecard photo service, and 50+ stats with Pro. {{ gc.short_name }} has none of these. It's only a scorecard.
+A lot. TheGrint is a full golf platform: GPS yardages on 40,000+ courses, USGA Handicap IDs in the US (it's a licensed data affiliate of the USGA), live leaderboards, side games like skins and [Stableford](/apps/golf-caddie/guides/stableford-scoring-explained/), a scorecard photo service, and 50+ stats with Pro. {{ gc.short_name }} has none of these. It's only a scorecard.
 
 If any of these is why you play with an app, TheGrint is the better pick:
 

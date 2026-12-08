@@ -72,7 +72,7 @@ Most of the free golf GPS apps we checked. On November 30, 2026, the US App Stor
 | SwingU | Yes | Not listed |
 | TheGrint | Yes | Not listed |
 
-"Ads, per its age rating" means the listing says "Contains: Advertising." That line describes the app, not every screen: the ads may only appear in the free version. Listings change with each update, so check the current one before you download. For what each app's free version and paid plan include, see {{ gc.short_name }} vs [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/).
+"Ads, per its age rating" means the listing says "Contains: Advertising." That line describes the app, not every screen: the ads may only appear in the free version. Listings change with each update, so check the current one before you download. For what each app's free version and paid plan include, see {{ gc.short_name }} vs [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [SwingU](/apps/golf-caddie/guides/golf-caddie-vs-swingu/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/).
 
 ## Does paying remove the ads?
 
