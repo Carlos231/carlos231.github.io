@@ -147,3 +147,4 @@ Search Console limits indexing requests per day. Do the seven above first; if it
 **New pages (request indexing once after deploy):**
 1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-swingu/`
 2. `https://carlos231.github.io/apps/golf-caddie/guides/stableford-scoring-explained/`
+3. `https://carlos231.github.io/apps/golf-caddie/guides/what-is-a-good-golf-score/`
