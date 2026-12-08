@@ -142,7 +142,7 @@ Search Console limits indexing requests per day. Do the seven above first; if it
 
 **Indexing:** after the owner resubmitted the sitemap and requested indexing, pages Google hadn't seen on 2026-11-30 now get impressions: the app page (7), help page (7), guides index (6), vs Golf Pad (41), no ads (8), vs Birdie (6).
 
-**Fixes (StoRank `seo-weekly`, logged as pending):** circles-and-squares title and meta, Arccos title, putts title. The 2026-11-30 fixes (prices, 18Birdies, Hole19) are linked to PR #19 but stay "pending" until `gh` is installed for `seo-confirm`. Judge both batches around 2026-12-28 and 2027-01-04.
+**Fixes (StoRank `seo-weekly`, logged as pending):** Arccos title, putts title. The circles-and-squares title and meta change was held on 2026-12-07 (owner, following Fable's 3-4 week rule: the page went live 2026-11-24). Re-propose it around 2026-12-22 with that week's numbers. Proposed then: title "Golf Scorecard Circles and Squares: Every Mark", and a description that promises the par 3/4/5 chart instead of giving the whole answer. The 2026-11-30 fixes (prices, 18Birdies, Hole19) are linked to PR #19 but stay "pending" until `gh` is installed for `seo-confirm`. Judge both batches around 2026-12-28 and 2027-01-04.
 
 **New pages (request indexing once after deploy):**
 1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-swingu/`

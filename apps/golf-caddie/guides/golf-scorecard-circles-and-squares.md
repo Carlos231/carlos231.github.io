@@ -1,7 +1,7 @@
 ---
 title: "What circles and squares mean on a golf scorecard"
-html_title: "Golf Scorecard Circles and Squares: Every Mark | Golf Caddie"
-description: "Golf scorecard circles and squares: a circle is a birdie and a square is a bogey. See the double marks and the mark for every score on a par 3, 4, or 5."
+html_title: "Golf Scorecard Circles and Squares Explained | Golf Caddie"
+description: "What do circles and squares mean on a golf scorecard? A circle is a birdie, two circles an eagle, a square a bogey, two squares a double bogey or worse."
 permalink: /apps/golf-caddie/guides/golf-scorecard-circles-and-squares/
 image: /assets/og/golf-scorecard-circles-and-squares.png
 date: 2026-11-24
