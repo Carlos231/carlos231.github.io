@@ -31,9 +31,15 @@ Then:
 - **Lighthouse:** compare scores to last week (record them in the PR body). Flag any category that dropped 5+ points or sits below 90 for SEO or accessibility. Fix small, clear issues (missing alt text, contrast, heading order). List anything bigger as a follow-up; don't start a redesign.
 
 **Search Console comes from StoRank** (`../storank`, owner decision 2026-11-30). Use its tools and skills; don't write your own Search Console scripts:
-1. From `../storank`, load the key the way its `scripts/weekly.sh` does (`GSC_SERVICE_ACCOUNT` from `~/.config/storank/gsc.json`), then run `node src/cli.js seo-collect --site golf-caddie-site` and `node src/cli.js seo-brief --site golf-caddie-site`.
+1. From `../storank`, first run `node src/cli.js seo-confirm --site golf-caddie-site` (read-only `gh`; marks fixes from merged PRs as shipped so the brief can measure them). Then load the key the way its `scripts/weekly.sh` does (`GSC_SERVICE_ACCOUNT` from `~/.config/storank/gsc.json`) and run `node src/cli.js seo-collect --site golf-caddie-site` and `node src/cli.js seo-brief --site golf-caddie-site`.
 2. Follow StoRank's `seo-weekly` skill (`../storank/.claude/skills/seo-weekly/SKILL.md`) with that brief: at most ~8 small fixes in this repo, each logged with `seo-log --pending`, and its report in `../storank/reports/`. Don't run git in `../storank`. Fable's guide limits it: skip any page changed in the last 21 days (check `git log -1 --format=%cs -- <file>` and `last_modified_at`), and list rewrites of live copy as before → after proposals for the owner's OK instead of making them.
 3. Record the totals and anything held in `marketing/seo-tracking.md`, and use the brief's queries when re-scoring the backlog in Step 2.
+
+**Fable checkpoints** (`marketing/fable-guide.md`), every run:
+- **Downloads first.** Ask the owner for a fresh GoatCounter export (saved outside the repo) if the last one in `seo-tracking.md` is more than two weeks old, and rank pages and page types by App Store taps per view (event names `app-store-<placement><page url>`). Taps outrank impressions when re-scoring the backlog.
+- **Top fixes still open.** Check the status table in `fable-guide.md`. Remind the owner of any open item ranked above site work (the App Store listing; one backlink a week) and update the table with what they say.
+- **8-week decision (about 2027-01-09).** On the first run after that date, compare indexed pages with the 2026-11-30 count (18 of 24). If it hasn't grown, Fable's rule is to stop editing pages and put the effort into links: say so and skip Step 3.
+- **Held items.** Re-propose anything `seo-tracking.md` lists as held once its 3–4 weeks have passed (for example the circles-and-squares title, around 2026-12-22).
 
 ## Step 2: Refill content-backlog.md (content-strategy skill)
 
@@ -109,7 +115,7 @@ The owner commits, pushes, and opens every pull request (owner decision 2026-12-
    - `Add <topic> guide` (one commit per page)
    - `Draft week NN social posts`
 3. Give the PR title (`Weekly marketing YYYY-MM-DD`) and the PR body to paste.
-4. Once the owner says the PR is open, link this week's StoRank fixes to it: from `../storank`, `node src/cli.js seo-stamp --site golf-caddie-site --pr <url>`. At the start of each run, `node src/cli.js seo-confirm --site golf-caddie-site` marks fixes from merged PRs as shipped (needs `gh`, read-only).
+4. Once the owner says the PR is open, link this week's StoRank fixes to it: from `../storank`, `node src/cli.js seo-stamp --site golf-caddie-site --pr <url>`.
 5. **Never merge.** The user reviews and merges.
 
 PR body:
