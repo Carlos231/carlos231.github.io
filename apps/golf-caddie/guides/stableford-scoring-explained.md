@@ -95,7 +95,7 @@ Eighteen points on nine holes is net par for the nine: 41 strokes minus 5 handic
 
 ## What's a good Stableford score?
 
-36 points over 18 holes means you played to your handicap, because net par on every hole is 2 points × 18. Anything above 36 beat your handicap. In scratch Stableford, with no handicap strokes, 36 points means even par.
+36 points over 18 holes means you played to your handicap, because net par on every hole is 2 points × 18. Anything above 36 beat your handicap. For how handicaps compare across golfers, see [what is a good golf score](/apps/golf-caddie/guides/what-is-a-good-golf-score/). In scratch Stableford, with no handicap strokes, 36 points means even par.
 
 For nine holes, the matching target is 18 points. If you're tracking how you're doing over a season, points are a fairer measure than gross score on days when one blow-up hole would otherwise hide a good round.
 

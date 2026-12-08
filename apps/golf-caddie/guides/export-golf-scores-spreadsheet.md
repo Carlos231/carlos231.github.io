@@ -48,7 +48,7 @@ cta_heading: "Keep score now, analyze it later"
 
 Yes, if your scorecard app exports a CSV file. CSV is a plain spreadsheet format that Excel, Numbers, and Google Sheets all open. In {{ gc.short_name }}, go to Settings, then Your Data, then Export Rounds (CSV), and choose where to send the file. You get every round you've scored, one row per hole.
 
-Exporting gives you something an app's stats screen can't: your numbers in a place you control, to sort, filter, and chart however you like. It's also a backup that doesn't depend on any app.
+Exporting gives you something an app's stats screen can't: your numbers in a place you control, to sort, filter, and chart however you like. It's also a backup that doesn't depend on any app, and the simplest way to find your real average, the score worth beating ([what is a good golf score](/apps/golf-caddie/guides/what-is-a-good-golf-score/)).
 
 {% comment %}
 TODO(owner): screenshots. Add a screenshot of Settings → Your Data with the Export Rounds (CSV) button,
