@@ -259,7 +259,7 @@ faq:
       </table>
     </div>
     <p class="note">{{ gc.pricing.price_note }}</p>
-    <p style="margin-top:22px"><a class="btn" href="{{ gc.urls.download }}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="app-store-app-pricing" data-goatcounter-title="{{ page.url }}">Try it free on the App Store</a></p>
+    <p style="margin-top:22px"><a class="btn" href="{{ gc.urls.download }}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="app-store-app-pricing{{ page.url }}" data-goatcounter-title="{{ page.url }}">Try it free on the App Store</a></p>
   </div>
 </section>
 
@@ -314,7 +314,7 @@ faq:
   <div class="wrap">
     <h2>Score your next round from your wrist</h2>
     <p>Free on the App Store. Try Pro free for {{ gc.pricing.trial_days }} days, then keep it for a one-time ${{ gc.pricing.pro_price }}.</p>
-    <a class="btn" href="{{ gc.urls.download }}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="app-store-app-final" data-goatcounter-title="{{ page.url }}">Get {{ gc.short_name }} on the App Store</a>
+    <a class="btn" href="{{ gc.urls.download }}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="app-store-app-final{{ page.url }}" data-goatcounter-title="{{ page.url }}">Get {{ gc.short_name }} on the App Store</a>
   </div>
 </section>
 </main>

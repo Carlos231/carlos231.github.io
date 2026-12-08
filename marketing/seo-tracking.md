@@ -148,3 +148,9 @@ Search Console limits indexing requests per day. Do the seven above first; if it
 1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-swingu/`
 2. `https://carlos231.github.io/apps/golf-caddie/guides/stableford-scoring-explained/`
 3. `https://carlos231.github.io/apps/golf-caddie/guides/what-is-a-good-golf-score/`
+
+## GoatCounter, Nov 15 – Dec 7 (owner's export, read 2026-12-07)
+
+64 page views and 7 App Store taps (about 1 in 9). Taps: `app-store-guide-inline` 5, `app-store-guide-bottom` 2; none from the home or app page (6 views between them). Referrers: Google 40, direct or unknown 20, chatgpt.com 2 (home and app page). Top pages: prices guide 15, circles and squares 15, 9 holes 4.
+
+**Event names changed 2026-12-07:** every App Store button now sends `app-store-<placement><page url>`, e.g. `app-store-guide-inline/apps/golf-caddie/guides/golf-scorecard-app-no-account/`, because GoatCounter keeps one title per event name and couldn't say which page a tap came from. Taps before the change sit under the old names. From the next export, rank pages and page types (comparison, how-to, scoring basics) by taps per view; that's the signal closest to downloads. App Store Connect campaigns and Web Referrer still show 0 (under Apple's 5-download threshold).
