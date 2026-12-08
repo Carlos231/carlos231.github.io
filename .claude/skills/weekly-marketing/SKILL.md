@@ -1,13 +1,13 @@
 ---
 name: weekly-marketing
-description: "Weekly marketing run for the Golf Caddie website. Use when the user says 'weekly marketing', 'run the weekly', 'this week's content', 'next week's posts', or asks to refill the content backlog, draft the next guides, and write the week's social posts. Reviews the latest SEO check results, refills content-backlog.md, drafts 2–3 guide pages, drafts 7 days of social posts in social/week-NN.md, and opens a pull request. Never merges."
+description: "Weekly marketing run for the Golf Caddie website. Use when the user says 'weekly marketing', 'run the weekly', 'this week's content', 'next week's posts', or asks to refill the content backlog, draft the next guides, and write the week's social posts. Reviews the latest SEO check results, refills content-backlog.md, drafts 2–3 guide pages, drafts 7 days of social posts in social/week-NN.md, and hands the changes over for the owner to commit and open a pull request. Never commits, pushes, or merges."
 metadata:
   version: 1.0.0
 ---
 
 # Weekly Marketing Run
 
-One pass per week: check site health, keep the backlog full, ship 2–3 genuinely useful pages, and draft a week of social posts that promote them. Everything lands in one pull request for the user to review. You never merge.
+One pass per week: check site health, keep the backlog full, ship 2–3 genuinely useful pages, and draft a week of social posts that promote them. Everything lands in the working tree for the owner to commit and open as one pull request. You never commit, push, or merge.
 
 Budget: aim to finish in one session. Quality beats volume. If only one page meets the bar this week, ship one.
 
@@ -98,18 +98,18 @@ Rules from the social skill: no AI tells (no "it's not X, it's Y", no negation l
 
 The user posts these manually. Don't schedule or publish anything.
 
-## Step 5: Check, commit, push, open the PR
+## Step 5: Check, then hand over (the owner commits, pushes, and opens the PR)
 
-1. Run the checklist in `CONTRIBUTING.md` for the new pages, then build and check locally (`marketing/tools/README.md`): `build-local.sh`, `check-site.py` (must report 0 failures), and `screenshots.mjs` for each new or changed page. Look at the phone and desktop screenshots yourself before committing, and give the owner the paths.
-2. Commit in logical single-line commits, staging specific files (the pre-commit hook runs; fix any ✖). For example:
+The owner commits, pushes, and opens every pull request (owner decision 2026-12-07). Never run `git commit`, `git push`, or `gh pr create`, even at the end of a weekly run.
+
+1. Run the checklist in `CONTRIBUTING.md` for the new pages, then build and check locally (`marketing/tools/README.md`): `build-local.sh`, `check-site.py` (must report 0 failures), and `screenshots.mjs` for each new or changed page. Look at the phone and desktop screenshots yourself, and give the owner the paths.
+2. Leave every change in the working tree and suggest logical single-line commits, with the exact files for each. For example:
    - `Fix broken links from weekly SEO check`
    - `Refill content backlog`
    - `Add <topic> guide` (one commit per page)
    - `Draft week NN social posts`
-3. Push the checked-out weekly branch only: `git push -u origin <branch>`. Never push to `main`.
-4. Open a pull request against the base from "Before you start":
-   - With `gh`: `gh pr create --base main --title "Weekly marketing YYYY-MM-DD" --body-file <file>`
-   - Without `gh`: give the user the compare link `https://github.com/Carlos231/carlos231.github.io/compare/main...<branch>?expand=1` and the PR body to paste.
+3. Give the PR title (`Weekly marketing YYYY-MM-DD`) and the PR body to paste.
+4. Once the owner says the PR is open, link this week's StoRank fixes to it: from `../storank`, `node src/cli.js seo-stamp --site golf-caddie-site --pr <url>`. At the start of each run, `node src/cli.js seo-confirm --site golf-caddie-site` marks fixes from merged PRs as shipped (needs `gh`, read-only).
 5. **Never merge.** The user reviews and merges.
 
 PR body:
@@ -122,4 +122,4 @@ PR body:
 
 ## Report to the user
 
-Keep it short: the PR link (or compare link), the pages drafted, the backlog changes, the SEO check findings, and anything that needs their decision. Don't paste full files.
+Keep it short: the suggested commits and PR body, the pages drafted, the backlog changes, the SEO check findings, and anything that needs their decision. Don't paste full files.

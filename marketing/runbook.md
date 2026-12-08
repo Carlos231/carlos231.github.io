@@ -56,7 +56,7 @@ The commit hook says "v<version> is live on the App Store" once it's time. Last 
 
 ## Weekly (pick a day, e.g. Monday, about 30–45 minutes of your time)
 
-1. **"Run the weekly"**. Claude reviews the SEO check results, refills [content-backlog.md](../content-backlog.md), drafts up to 3 guides on the branch you created, builds and screenshots them, and gives you the pull request link. Social posts are skipped until you start posting.
+1. **"Run the weekly"**. Claude reviews the SEO check results, refills [content-backlog.md](../content-backlog.md), drafts up to 3 guides on the branch you created, builds and screenshots them, and leaves the changes for you with suggested commits and the PR text. You commit, push, and open the PR, then tell Claude the PR link so StoRank can track its SEO fixes. Social posts are skipped until you start posting.
 2. Review the pull request: facts, competitor claims, and whether it sounds like you. Ask for changes or edit directly.
 3. Merge → **After every merge**.
 4. Post one social post a day from `social/week-NN.md` (X, Threads, Instagram/TikTok). Film the video hook when it's a good golf day. Reply to comments.
