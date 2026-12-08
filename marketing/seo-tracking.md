@@ -135,3 +135,15 @@ Golf Caddie vs Birdie, golf scorecard app with no ads, and Golf Caddie vs Golf P
 3. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/`
 
 Search Console limits indexing requests per day. Do the seven above first; if it says you've reached the quota, do these three the next day.
+
+## Weekly check, 2026-12-07 (StoRank brief)
+
+**28 days to 2026-12-04:** 30 clicks, 2,880 impressions, 102 queries in the top 10 (2026-11-30: 17, 1,614, 72). Top pages: prices guide 1,013 impressions / 10 clicks; circles and squares 669 / 8; vs 18Birdies 238; vs Hole19 178; vs Arccos 174; putts 109.
+
+**Indexing:** after the owner resubmitted the sitemap and requested indexing, pages Google hadn't seen on 2026-11-30 now get impressions: the app page (7), help page (7), guides index (6), vs Golf Pad (41), no ads (8), vs Birdie (6).
+
+**Fixes (StoRank `seo-weekly`, logged as pending):** circles-and-squares title and meta, Arccos title, putts title. The 2026-11-30 fixes (prices, 18Birdies, Hole19) are linked to PR #19 but stay "pending" until `gh` is installed for `seo-confirm`. Judge both batches around 2026-12-28 and 2027-01-04.
+
+**New pages (request indexing once after deploy):**
+1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-swingu/`
+2. `https://carlos231.github.io/apps/golf-caddie/guides/stableford-scoring-explained/`
