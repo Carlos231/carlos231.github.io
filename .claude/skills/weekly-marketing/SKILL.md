@@ -13,7 +13,7 @@ Budget: aim to finish in one session. Quality beats volume. If only one page mee
 
 ## Before you start
 
-1. Read `CLAUDE.md`, `CONTRIBUTING.md`, `.agents/product-marketing.md` (voice, objections, Learnings), and `_data/golf_caddie.yml` (the only source for app facts).
+1. Read `marketing/fable-guide.md` first: its rules take priority over this skill and over StoRank's `seo-weekly` (owner decision 2026-12-07). Then read `CLAUDE.md`, `CONTRIBUTING.md`, `.agents/product-marketing.md` (voice, objections, Learnings), and `_data/golf_caddie.yml` (the only source for app facts).
 2. Read `content-backlog.md`, the existing guides in `apps/golf-caddie/guides/`, and the latest `social/week-NN.md`, so you don't duplicate topics or posts.
 3. Branch: work on the branch the owner has checked out. If it's `main`, stop and ask them to create one (suggest `git switch -c weekly-YYYY-MM-DD`). Never create, switch, or delete branches yourself. If `main` doesn't have `_layouts/guide.html` yet, the SEO setup hasn't merged: stop and point the user to "Merge day" in `marketing/runbook.md`.
 4. Read `marketing/seo-tracking.md` for the current measurement window and anything the owner asked to hold.
@@ -32,7 +32,7 @@ Then:
 
 **Search Console comes from StoRank** (`../storank`, owner decision 2026-11-30). Use its tools and skills; don't write your own Search Console scripts:
 1. From `../storank`, load the key the way its `scripts/weekly.sh` does (`GSC_SERVICE_ACCOUNT` from `~/.config/storank/gsc.json`), then run `node src/cli.js seo-collect --site golf-caddie-site` and `node src/cli.js seo-brief --site golf-caddie-site`.
-2. Follow StoRank's `seo-weekly` skill (`../storank/.claude/skills/seo-weekly/SKILL.md`) with that brief: at most ~8 small fixes in this repo, each logged with `seo-log --pending`, and its report in `../storank/reports/`. Don't run git in `../storank`.
+2. Follow StoRank's `seo-weekly` skill (`../storank/.claude/skills/seo-weekly/SKILL.md`) with that brief: at most ~8 small fixes in this repo, each logged with `seo-log --pending`, and its report in `../storank/reports/`. Don't run git in `../storank`. Fable's guide limits it: skip any page changed in the last 21 days (check `git log -1 --format=%cs -- <file>` and `last_modified_at`), and list rewrites of live copy as before → after proposals for the owner's OK instead of making them.
 3. Record the totals and anything held in `marketing/seo-tracking.md`, and use the brief's queries when re-scoring the backlog in Step 2.
 
 ## Step 2: Refill content-backlog.md (content-strategy skill)

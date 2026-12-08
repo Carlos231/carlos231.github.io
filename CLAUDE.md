@@ -3,6 +3,7 @@
 Jekyll site on GitHub Pages (https://carlos231.github.io) marketing the iOS + watchOS app "Golf Caddie - Simple Scorecard" (App Store ID 6760603837). Goal: organic traffic from Google, Bing, and AI answer engines. No paid ads.
 
 ## Before any marketing task
+- **Follow Fable's guide first:** `marketing/fable-guide.md` (also pointed to from `README.md`). Its rules take priority over other skills and tools, including StoRank's `seo-weekly`. Change one only when data shows it's costing downloads, with the numbers in `marketing/seo-tracking.md` and the owner's OK (owner decision 2026-12-07).
 - Read `.agents/product-marketing.md` first (positioning, voice, objections, learnings).
 - `marketing/runbook.md` is the owner's schedule (what to do and when). Keep it current when a process changes.
 - `content-backlog.md` is the prioritized topic list.
