@@ -1,19 +1,19 @@
 ---
 name: weekly-marketing
-description: "Weekly marketing run for the Golf Caddie website. Use when the user says 'weekly marketing', 'run the weekly', 'this week's content', 'next week's posts', or asks to refill the content backlog, draft the next guides, and write the week's social posts. Reviews the latest SEO check results, refills content-backlog.md, drafts 2–3 guide pages, drafts 7 days of social posts in social/week-NN.md, and opens a pull request. Never merges."
+description: "Weekly marketing run for the Golf Caddie website. Use when the user says 'weekly marketing', 'run the weekly', 'this week's content', 'next week's posts', or asks to refill the content backlog, draft the next guides, and write the week's social posts. Reviews the latest SEO check results, refills content-backlog.md, drafts 2–3 guide pages, drafts 7 days of social posts in social/week-NN.md, and hands the changes over for the owner to commit and open a pull request. Never commits, pushes, or merges."
 metadata:
   version: 1.0.0
 ---
 
 # Weekly Marketing Run
 
-One pass per week: check site health, keep the backlog full, ship 2–3 genuinely useful pages, and draft a week of social posts that promote them. Everything lands in one pull request for the user to review. You never merge.
+One pass per week: check site health, keep the backlog full, ship 2–3 genuinely useful pages, and draft a week of social posts that promote them. Everything lands in the working tree for the owner to commit and open as one pull request. You never commit, push, or merge.
 
 Budget: aim to finish in one session. Quality beats volume. If only one page meets the bar this week, ship one.
 
 ## Before you start
 
-1. Read `CLAUDE.md`, `CONTRIBUTING.md`, `.agents/product-marketing.md` (voice, objections, Learnings), and `_data/golf_caddie.yml` (the only source for app facts).
+1. Read `marketing/fable-guide.md` first: its rules take priority over this skill and over StoRank's `seo-weekly` (owner decision 2026-12-07). Then read `CLAUDE.md`, `CONTRIBUTING.md`, `.agents/product-marketing.md` (voice, objections, Learnings), and `_data/golf_caddie.yml` (the only source for app facts).
 2. Read `content-backlog.md`, the existing guides in `apps/golf-caddie/guides/`, and the latest `social/week-NN.md`, so you don't duplicate topics or posts.
 3. Branch: work on the branch the owner has checked out. If it's `main`, stop and ask them to create one (suggest `git switch -c weekly-YYYY-MM-DD`). Never create, switch, or delete branches yourself. If `main` doesn't have `_layouts/guide.html` yet, the SEO setup hasn't merged: stop and point the user to "Merge day" in `marketing/runbook.md`.
 4. Read `marketing/seo-tracking.md` for the current measurement window and anything the owner asked to hold.
@@ -31,9 +31,15 @@ Then:
 - **Lighthouse:** compare scores to last week (record them in the PR body). Flag any category that dropped 5+ points or sits below 90 for SEO or accessibility. Fix small, clear issues (missing alt text, contrast, heading order). List anything bigger as a follow-up; don't start a redesign.
 
 **Search Console comes from StoRank** (`../storank`, owner decision 2026-11-30). Use its tools and skills; don't write your own Search Console scripts:
-1. From `../storank`, load the key the way its `scripts/weekly.sh` does (`GSC_SERVICE_ACCOUNT` from `~/.config/storank/gsc.json`), then run `node src/cli.js seo-collect --site golf-caddie-site` and `node src/cli.js seo-brief --site golf-caddie-site`.
-2. Follow StoRank's `seo-weekly` skill (`../storank/.claude/skills/seo-weekly/SKILL.md`) with that brief: at most ~8 small fixes in this repo, each logged with `seo-log --pending`, and its report in `../storank/reports/`. Don't run git in `../storank`.
+1. From `../storank`, first run `node src/cli.js seo-confirm --site golf-caddie-site` (read-only `gh`; marks fixes from merged PRs as shipped so the brief can measure them). Then load the key the way its `scripts/weekly.sh` does (`GSC_SERVICE_ACCOUNT` from `~/.config/storank/gsc.json`) and run `node src/cli.js seo-collect --site golf-caddie-site` and `node src/cli.js seo-brief --site golf-caddie-site`.
+2. Follow StoRank's `seo-weekly` skill (`../storank/.claude/skills/seo-weekly/SKILL.md`) with that brief: at most ~8 small fixes in this repo, each logged with `seo-log --pending`, and its report in `../storank/reports/`. Don't run git in `../storank`. Fable's guide limits it: skip any page changed in the last 21 days (check `git log -1 --format=%cs -- <file>` and `last_modified_at`), and list rewrites of live copy as before → after proposals for the owner's OK instead of making them.
 3. Record the totals and anything held in `marketing/seo-tracking.md`, and use the brief's queries when re-scoring the backlog in Step 2.
+
+**Fable checkpoints** (`marketing/fable-guide.md`), every run:
+- **Downloads first.** Ask the owner for a fresh GoatCounter export (saved outside the repo) if the last one in `seo-tracking.md` is more than two weeks old, and rank pages and page types by App Store taps per view (event names `app-store-<placement><page url>`). Taps outrank impressions when re-scoring the backlog.
+- **Top fixes still open.** Check the status table in `fable-guide.md`. Remind the owner of any open item ranked above site work (the App Store listing; one backlink a week) and update the table with what they say.
+- **8-week decision (about 2027-01-09).** On the first run after that date, compare indexed pages with the 2026-11-30 count (18 of 24). If it hasn't grown, Fable's rule is to stop editing pages and put the effort into links: say so and skip Step 3.
+- **Held items.** Re-propose anything `seo-tracking.md` lists as held once its 3–4 weeks have passed (for example the circles-and-squares title, around 2026-12-22).
 
 ## Step 2: Refill content-backlog.md (content-strategy skill)
 
@@ -98,18 +104,18 @@ Rules from the social skill: no AI tells (no "it's not X, it's Y", no negation l
 
 The user posts these manually. Don't schedule or publish anything.
 
-## Step 5: Check, commit, push, open the PR
+## Step 5: Check, then hand over (the owner commits, pushes, and opens the PR)
 
-1. Run the checklist in `CONTRIBUTING.md` for the new pages, then build and check locally (`marketing/tools/README.md`): `build-local.sh`, `check-site.py` (must report 0 failures), and `screenshots.mjs` for each new or changed page. Look at the phone and desktop screenshots yourself before committing, and give the owner the paths.
-2. Commit in logical single-line commits, staging specific files (the pre-commit hook runs; fix any ✖). For example:
+The owner commits, pushes, and opens every pull request (owner decision 2026-12-07). Never run `git commit`, `git push`, or `gh pr create`, even at the end of a weekly run.
+
+1. Run the checklist in `CONTRIBUTING.md` for the new pages, then build and check locally (`marketing/tools/README.md`): `build-local.sh`, `check-site.py` (must report 0 failures), and `screenshots.mjs` for each new or changed page. Look at the phone and desktop screenshots yourself, and give the owner the paths.
+2. Leave every change in the working tree and suggest logical single-line commits, with the exact files for each. For example:
    - `Fix broken links from weekly SEO check`
    - `Refill content backlog`
    - `Add <topic> guide` (one commit per page)
    - `Draft week NN social posts`
-3. Push the checked-out weekly branch only: `git push -u origin <branch>`. Never push to `main`.
-4. Open a pull request against the base from "Before you start":
-   - With `gh`: `gh pr create --base main --title "Weekly marketing YYYY-MM-DD" --body-file <file>`
-   - Without `gh`: give the user the compare link `https://github.com/Carlos231/carlos231.github.io/compare/main...<branch>?expand=1` and the PR body to paste.
+3. Give the PR title (`Weekly marketing YYYY-MM-DD`) and the PR body to paste.
+4. Once the owner says the PR is open, link this week's StoRank fixes to it: from `../storank`, `node src/cli.js seo-stamp --site golf-caddie-site --pr <url>`.
 5. **Never merge.** The user reviews and merges.
 
 PR body:
@@ -122,4 +128,4 @@ PR body:
 
 ## Report to the user
 
-Keep it short: the PR link (or compare link), the pages drafted, the backlog changes, the SEO check findings, and anything that needs their decision. Don't paste full files.
+Keep it short: the suggested commits and PR body, the pages drafted, the backlog changes, the SEO check findings, and anything that needs their decision. Don't paste full files.

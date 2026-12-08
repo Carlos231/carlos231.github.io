@@ -48,7 +48,7 @@ cta_heading: "Keep score now, analyze it later"
 
 Yes, if your scorecard app exports a CSV file. CSV is a plain spreadsheet format that Excel, Numbers, and Google Sheets all open. In {{ gc.short_name }}, go to Settings, then Your Data, then Export Rounds (CSV), and choose where to send the file. You get every round you've scored, one row per hole.
 
-Exporting gives you something an app's stats screen can't: your numbers in a place you control, to sort, filter, and chart however you like. It's also a backup that doesn't depend on any app.
+Exporting gives you something an app's stats screen can't: your numbers in a place you control, to sort, filter, and chart however you like. It's also a backup that doesn't depend on any app, and the simplest way to find your real average, the score worth beating ([what is a good golf score](/apps/golf-caddie/guides/what-is-a-good-golf-score/)).
 
 {% comment %}
 TODO(owner): screenshots. Add a screenshot of Settings → Your Data with the Export Rounds (CSV) button,
@@ -106,7 +106,7 @@ These assume the export starts in cell A1, so the columns run from A (`date`) to
 
 Change the date, course, and hole number to your own. The date has to match the way your spreadsheet shows the `date` column.
 
-For trends, a pivot table does the rest: rows by `course` and `hole`, values as the average of `hole_vs_par`. The holes with the highest average are the ones costing you the most. For what to look for in putting numbers, see [how to track putts](/apps/golf-caddie/guides/how-to-track-putts/).
+For trends, a pivot table does the rest: rows by `course` and `hole`, values as the average of `hole_vs_par`. The holes with the highest average are the ones costing you the most. For what to look for in putting numbers, see [how to track putts](/apps/golf-caddie/guides/how-to-track-putts/). Playing Stableford? One formula turns `hole_vs_par` into points: see [Stableford scoring explained](/apps/golf-caddie/guides/stableford-scoring-explained/).
 
 ## Can an AI assistant analyze your golf rounds?
 

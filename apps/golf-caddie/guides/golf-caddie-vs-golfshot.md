@@ -93,16 +93,10 @@ On the App Store, Golfshot's developer-declared privacy label lists Location, Co
 
 An app with GPS, handicap posting, tee-time deals, and ads needs more data, so a longer label is expected. It's still worth a look before you download: scroll to "App Privacy" on any App Store page. Our guide to [golf scorecard apps with no account](/apps/golf-caddie/guides/golf-scorecard-app-no-account/) explains how to read it.
 
-## What about battery on Apple Watch?
-
-Golfshot says an Apple Watch with its app gets you through a full round, and that you'll charge it every night. Its App Store listing also notes that GPS running in the background on your iPhone "can dramatically decrease battery life." {{ gc.short_name }} doesn't use GPS at all, on the watch or the iPhone.
-
-If your watch is older, or your battery health has dropped, that difference matters more. Our guide to [Apple Watch battery for 18 holes](/apps/golf-caddie/guides/apple-watch-battery-golf-round/) covers what drains it and the settings that help.
-
 ## Which should you choose?
 
 Stay with Golfshot if you use its GPS yardages, automatic shot tracking, Strokes Gained, or GHIN posting. Choose {{ gc.short_name }} if you only want your score, with no ads, no account, no GPS, and one payment instead of a yearly plan. Try {{ gc.short_name }} Pro free for {{ gc.pricing.trial_days }} days: there's nothing to cancel.
 
-Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Arccos](/apps/golf-caddie/guides/golf-caddie-vs-arccos/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/), another scorecard-only app.
+Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [SwingU](/apps/golf-caddie/guides/golf-caddie-vs-swingu/), [Arccos](/apps/golf-caddie/guides/golf-caddie-vs-arccos/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/), another scorecard-only app.
 
 <small>Sources, checked November 8, 2026 (US): Golfshot's [get Pro](https://golfshot.com/get-pro) and [facts](https://golfshot.com/facts-about-golfshot) pages, its blog post ["Do you need a golf watch, or just a golf app?"](https://golfshot.com/blog/do-you-need-a-golf-watch-or-just-a-golf-app) (October 8, 2026), and its [US App Store listing](https://apps.apple.com/us/app/golfshot-golf-gps-range-finder/id622851626). Prices change, so check before you buy.</small>

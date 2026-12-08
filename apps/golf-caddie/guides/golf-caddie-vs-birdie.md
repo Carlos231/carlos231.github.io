@@ -94,6 +94,6 @@ you noticed (setup time, taps per hole on the watch). Real observations only, no
 
 Choose Birdie if you keep score for two to four golfers or want net scores from a playing handicap. Choose {{ gc.short_name }} if you keep your own score, want putts and penalties on their own lines, want unlimited free rounds on iPhone, and want to score from your wrist, by voice, or from the Lock Screen.
 
-Comparing the bigger apps too? See {{ gc.short_name }} vs [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), or [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), or check [which golf apps have ads](/apps/golf-caddie/guides/golf-scorecard-app-no-ads/).
+Comparing the bigger apps too? See {{ gc.short_name }} vs [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [SwingU](/apps/golf-caddie/guides/golf-caddie-vs-swingu/), or [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), or check [which golf apps have ads](/apps/golf-caddie/guides/golf-scorecard-app-no-ads/).
 
 <small>Sources, checked November 30, 2026: Birdie's [US App Store listing](https://apps.apple.com/us/app/birdie-simple-golf-scorecard/id6759264088) (version 2.9.9) and [website](https://birdiegolf.pages.dev/). Birdie's website lists a $3.99 one-time price with no in-app purchases; its App Store listing, quoted here, shows a free download with a $4.99 Birdie Pro purchase. Prices and plans change, so check before you buy.</small>

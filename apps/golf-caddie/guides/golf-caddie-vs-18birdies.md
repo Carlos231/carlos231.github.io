@@ -88,14 +88,6 @@ On the App Store, 18Birdies' developer-declared label lists Usage Data under "Da
 
 An app with GPS, friends, and leagues needs your location and an identity, so a longer label is expected. Read it before you download: scroll to "App Privacy" on the app's App Store page. Our guide to a [golf scorecard app with no account](/apps/golf-caddie/guides/golf-scorecard-app-no-account/) explains what each label means and where {{ gc.short_name }} stores your rounds.
 
-## What about battery on Apple Watch?
-
-GPS uses more battery than a scorecard. 18Birdies' App Store listing carries Apple's note that the app "may use your location even when it isn't open, which can decrease device battery life." {{ gc.short_name }} doesn't use location at all, so scoring taps on the watch are light on battery.
-
-How long your watch lasts still depends on your model, its battery health, and whether a [workout](/apps/golf-caddie/guides/apple-watch-golf-workout/) or Always On Display is running. Our [Apple Watch battery guide](/apps/golf-caddie/guides/apple-watch-battery-golf-round/) covers what drains it during a round and the settings that help.
-
-{% include screenshot.html file="watch-3" watch=true alt="Golf Caddie Quick Start on Apple Watch with buttons for 18 Holes, Front 9, and Back 9" caption="Golf Caddie on Apple Watch never uses location, so scoring stays light on battery." %}
-
 ## Which should you choose?
 
 Choose 18Birdies if you want free GPS, handicap tracking, group scoring, or a golf community. Choose {{ gc.short_name }} if you only want your own scorecard, with no account and no GPS, and like scoring by voice or from the Lock Screen. The iPhone scorecard is free, and Pro is a one-time ${{ gc.pricing.pro_price }} (US price).

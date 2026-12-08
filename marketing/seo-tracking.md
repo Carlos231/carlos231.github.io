@@ -135,3 +135,22 @@ Golf Caddie vs Birdie, golf scorecard app with no ads, and Golf Caddie vs Golf P
 3. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/`
 
 Search Console limits indexing requests per day. Do the seven above first; if it says you've reached the quota, do these three the next day.
+
+## Weekly check, 2026-12-07 (StoRank brief)
+
+**28 days to 2026-12-04:** 30 clicks, 2,880 impressions, 102 queries in the top 10 (2026-11-30: 17, 1,614, 72). Top pages: prices guide 1,013 impressions / 10 clicks; circles and squares 669 / 8; vs 18Birdies 238; vs Hole19 178; vs Arccos 174; putts 109.
+
+**Indexing:** after the owner resubmitted the sitemap and requested indexing, pages Google hadn't seen on 2026-11-30 now get impressions: the app page (7), help page (7), guides index (6), vs Golf Pad (41), no ads (8), vs Birdie (6).
+
+**Fixes (StoRank `seo-weekly`, logged as pending):** Arccos title, putts title. The circles-and-squares title and meta change was held on 2026-12-07 (owner, following Fable's 3-4 week rule: the page went live 2026-11-24). Re-propose it around 2026-12-22 with that week's numbers. Proposed then: title "Golf Scorecard Circles and Squares: Every Mark", and a description that promises the par 3/4/5 chart instead of giving the whole answer. The 2026-11-30 fixes (prices, 18Birdies, Hole19) are linked to PR #19 but stay "pending" until `gh` is installed for `seo-confirm`. Judge both batches around 2026-12-28 and 2027-01-04.
+
+**New pages (request indexing once after deploy):**
+1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-swingu/`
+2. `https://carlos231.github.io/apps/golf-caddie/guides/stableford-scoring-explained/`
+3. `https://carlos231.github.io/apps/golf-caddie/guides/what-is-a-good-golf-score/`
+
+## GoatCounter, Nov 15 – Dec 7 (owner's export, read 2026-12-07)
+
+64 page views and 7 App Store taps (about 1 in 9). Taps: `app-store-guide-inline` 5, `app-store-guide-bottom` 2; none from the home or app page (6 views between them). Referrers: Google 40, direct or unknown 20, chatgpt.com 2 (home and app page). Top pages: prices guide 15, circles and squares 15, 9 holes 4.
+
+**Event names changed 2026-12-07:** every App Store button now sends `app-store-<placement><page url>`, e.g. `app-store-guide-inline/apps/golf-caddie/guides/golf-scorecard-app-no-account/`, because GoatCounter keeps one title per event name and couldn't say which page a tap came from. Taps before the change sit under the old names. From the next export, rank pages and page types (comparison, how-to, scoring basics) by taps per view; that's the signal closest to downloads. App Store Connect campaigns and Web Referrer still show 0 (under Apple's 5-download threshold).

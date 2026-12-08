@@ -85,7 +85,7 @@ For yardages, you'd use the course's markers instead of GPS. {{ gc.short_name }}
 
 Stay with Golf Pad if you use its GPS distances, track shots, keep score for your group, or want Premium's Strokes Gained and handicap posting. Choose {{ gc.short_name }} if you keep your own score, want no ads without paying every year, and want to score from your wrist or by voice.
 
-Try {{ gc.short_name }} Pro free for {{ gc.pricing.trial_days }} days: there's nothing to cancel. Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/), another scorecard-only app. Or check [which golf apps have ads](/apps/golf-caddie/guides/golf-scorecard-app-no-ads/).
+Try {{ gc.short_name }} Pro free for {{ gc.pricing.trial_days }} days: there's nothing to cancel. Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [Hole19](/apps/golf-caddie/guides/golf-caddie-vs-hole19/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), [SwingU](/apps/golf-caddie/guides/golf-caddie-vs-swingu/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/), another scorecard-only app. Or check [which golf apps have ads](/apps/golf-caddie/guides/golf-scorecard-app-no-ads/).
 
 {% comment %}
 TODO(owner): first-hand note. If you've used Golf Pad, add one line about what you noticed on the course (for example,

@@ -3,6 +3,7 @@
 Jekyll site on GitHub Pages (https://carlos231.github.io) marketing the iOS + watchOS app "Golf Caddie - Simple Scorecard" (App Store ID 6760603837). Goal: organic traffic from Google, Bing, and AI answer engines. No paid ads.
 
 ## Before any marketing task
+- **Follow Fable's guide first:** `marketing/fable-guide.md` (also pointed to from `README.md`). Its rules take priority over other skills and tools, including StoRank's `seo-weekly`. Change one only when data shows it's costing downloads, with the numbers in `marketing/seo-tracking.md` and the owner's OK (owner decision 2026-12-07).
 - Read `.agents/product-marketing.md` first (positioning, voice, objections, learnings).
 - `marketing/runbook.md` is the owner's schedule (what to do and when). Keep it current when a process changes.
 - `content-backlog.md` is the prioritized topic list.
@@ -30,7 +31,7 @@ Jekyll site on GitHub Pages (https://carlos231.github.io) marketing the iOS + wa
 - Format every page with the `seo-audit` skill's on-page rules: title 50–60 characters with the query first and brand last (`.claude/skills/seo-audit/references/title-tags.md`), meta description 150–160 characters with the query and a reason to click, one H1, query in the first 100 words, and one page per query (keyword map in `content-backlog.md`).
 - New pages start from `apps/golf-caddie/guides/_template.md` and follow the new-guide checklist in `CONTRIBUTING.md`: one page per search, one inline download box, a social image, `TODO(owner)` markers for real content, at least 3 links in from other guides, and a slot in the guides index.
 - Before committing, follow `CONTRIBUTING.md` (checklist + pre-commit hook in `.githooks/`), and build, check, and screenshot with `marketing/tools/` (`check-site.py` must report 0 failures; look at the phone and desktop screenshots).
-- Commits: one concise single-line message per logical change. Commit only when asked. Running the `weekly-marketing` skill counts as asking to commit and push the checked-out weekly branch and open a PR (never merge).
+- Commits: one concise single-line message per logical change. The owner commits, pushes, and opens every pull request, including after a `weekly-marketing` run (owner decision 2026-12-07): leave changes in the working tree and suggest the commits and PR text.
 - When reporting changes, summarize each file and link it. Don't paste full file contents into chat. Files themselves must always be complete (no "..." placeholders).
 - Show before → after for any existing page copy you rewrite, before rewriting it.
 - No mass-generated pages. Every page must be genuinely useful to a golfer.

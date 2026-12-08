@@ -7,32 +7,36 @@ Search potential is a judgment call (no paid keyword tools). Re-score once Searc
 
 **Order rule (owner decision, 2026-11-16):** rank by how close the searcher is to downloading. First, searches for an app or one of its features (Commercial, Comparison, and feature how-tos that only an app can answer). Then informational golf topics, which bring readers but few downloads. Within each group, higher score first. The table is in that order; `#` is a stable topic ID, not the rank. The weekly run drafts the top 2–3 `open` rows, three at most.
 
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-07
 
 **Positioning (owner, 2026-11-14):** lead with simple scoring (a stroke and putt counter), scoring without the phone in hand (Apple Watch, Siri, Lock Screen), and pay once. Battery is not a lead point and stays inside the battery guide until there is a measured test. See Differentiation in `.agents/product-marketing.md`.
 
 **Publishing (owner, 2026-11-16):** the pause set on 2026-11-14 is lifted. After the redesign the owner saw clearly more search and site activity and asked for new pages. Keep it to three pages a run, each answering a search no existing page answers, built from the template and checked with `marketing/tools/`. Keep working on links (`marketing/backlink-drafts.md`) alongside.
 
-**Keyword map (one page per query):** the home page (`/`) owns "golf stroke counter app", "putt counter", and "golf score tracker for iPhone". The app page (`/apps/golf-caddie/`) owns "simple golf scorecard app" and "golf scorecard app for Apple Watch". The help page owns "Golf Caddie help / how to use". Each guide owns its own target query in the table below; the newest: #26 "birdie golf scorecard app", #29 "golf scorecard app no ads", #27 "golf pad alternative". The prices guide (#19) ranks for "what features justify paying for a premium golf scoring app?" and "which golf apps let me try advanced features before subscribing?", so those questions belong to it; don't start a separate trial or "is premium worth it" page. Don't create a guide targeting a query that's already owned. #3 (best simple scorecard apps) targets the roundup query "best golf scorecard app for apple watch", a different intent; link it to the app page.
+**Keyword map (one page per query):** the home page (`/`) owns "golf stroke counter app", "putt counter", and "golf score tracker for iPhone". The app page (`/apps/golf-caddie/`) owns "simple golf scorecard app" and "golf scorecard app for Apple Watch". The help page owns "Golf Caddie help / how to use". Each guide owns its own target query in the table below; the newest: #28 "swingu alternative", #10 "stableford scoring explained", #33 "what is a good golf score". The prices guide (#19) ranks for "what features justify paying for a premium golf scoring app?" and "which golf apps let me try advanced features before subscribing?", so those questions belong to it; don't start a separate trial or "is premium worth it" page. Don't create a guide targeting a query that's already owned. #3 (best simple scorecard apps) targets the roundup query "best golf scorecard app for apple watch", a different intent; link it to the app page.
 
 ## Backlog
 
 | # | Topic | Target query | Intent | Angle (what we add) | Score | Status | Page |
 |---|---|---|---|---|---|---|---|
-| 28 | Golf Caddie vs SwingU | swingu alternative | Comparison | SwingU is a GPS and scorecard app with 136,000+ US ratings that AI answers name for scorecard prompts; its listing says "Contains: Advertising" and offers Plus, Premium, and Pro plans (checked 2026-11-30). A dated who-needs-which, checked on its own site | 6.2 | open | /apps/golf-caddie/guides/golf-caddie-vs-swingu/ |
-| 34 | Golf Caddie vs GolfLogix | golflogix alternative | Comparison | GolfLogix (110,000+ US ratings) appears in the App Store's "You Might Also Like" row on Golf Caddie's own listing (2026-11-30), so App Store shoppers compare the two. A dated free vs paid breakdown in the same honest format, checked on its own site | 6.0 | open | /apps/golf-caddie/guides/golf-caddie-vs-golflogix/ |
+| 34 | Golf Caddie vs GolfLogix | golflogix alternative | Comparison | GolfLogix (110,000+ US ratings) appears in the App Store's "You Might Also Like" row on Golf Caddie's own listing (2026-11-30), so App Store shoppers compare the two. A dated free vs paid breakdown in the same honest format, checked on its own site | 6.0 | waiting (free tier undocumented: check in the app) | /apps/golf-caddie/guides/golf-caddie-vs-golflogix/ |
+| 35 | Golf Caddie vs Golf GameBook | golf gamebook alternative | Comparison | Golf GameBook appears in "You Might Also Like" on Golf Caddie's App Store listing (2,300+ US ratings, checked 2026-12-07). A dated free vs paid breakdown for golfers who only want the score, same honest format as the other comparisons | 5.8 | open | /apps/golf-caddie/guides/golf-caddie-vs-golf-gamebook/ |
 | 3 | Best simple golf scorecard apps for Apple Watch (2026) | best golf scorecard app for apple watch | Commercial | Criteria-based roundup of scoring-first apps tested hands-on: names the big apps first, says honestly what each does well, and includes indie no-GPS options | 7.7 | waiting (owner hands-on testing) | /apps/golf-caddie/guides/best-simple-golf-scorecard-apps-apple-watch/ |
-| 33 | What is a good golf score? | what is a good golf score | Informational | The USGA's own data (its 2024 Golf Scorecard: average Handicap Index 14.2 for men, 28.7 for women; check for a newer edition) turned into score-vs-par targets by level, with the caveat that golfers with a handicap score better than golfers overall. Most results quote one unsourced "average score" | 6.3 | open | /apps/golf-caddie/guides/what-is-a-good-golf-score/ |
+| 38 | How to score a lost ball or out of bounds | lost ball penalty golf | Informational | A worked card for both options, stroke and distance (Rule 18.2) and the Local Rule E-5 alternative, showing the exact number to write on each hole; most results explain the rule but not the score. Ties to the penalty counter | 6.9 | open | /apps/golf-caddie/guides/lost-ball-out-of-bounds-score/ |
 | 7 | How a golf handicap is calculated | how is golf handicap calculated | Informational | A worked World Handicap System example with real numbers (score differential, best 8 of 20, caps), sourced from the USGA Rules of Handicapping | 6.3 | open | /apps/golf-caddie/guides/how-golf-handicap-is-calculated/ |
+| 36 | Do gimmes count in golf? | do gimmes count in golf | Informational | What to write on the card when you pick up a short putt, cited to the Rules of Golf (holing out in stroke play, concessions in match play) and the Rules of Handicapping (most likely score), where most results only argue etiquette | 6.3 | open | /apps/golf-caddie/guides/do-gimmes-count-in-golf/ |
 | 20 | How to keep score in a golf scramble | how to keep score in a scramble | Informational | A worked 4-person scramble card (one team ball, one score per hole, drive-count rules) that most results describe only in text, plus how to score it as one card in any app | 6.2 | open | /apps/golf-caddie/guides/how-to-score-a-golf-scramble/ |
 | 32 | Printable golf scorecard | printable golf scorecard | Informational | A clean card that prints straight from the browser, with rows for putts and penalties and no sign-up or download, where the top results are template sites (checked 2026-11-30). Also a page other sites can link to | 6.0 | open | /apps/golf-caddie/guides/printable-golf-scorecard/ |
-| 10 | Stableford scoring explained | stableford scoring explained | Informational | Points table, handicap strokes by stroke index, and a worked 18-hole example converted from an ordinary stroke-play scorecard | 5.9 | open | /apps/golf-caddie/guides/stableford-scoring-explained/ |
 | 23 | How to read a golf scorecard | how to read a golf scorecard | Informational | An annotated card explaining every row golfers skip (tees, yardage, stroke index, course rating and slope) and how each is used, where most results only explain the score boxes | 5.9 | open | /apps/golf-caddie/guides/how-to-read-a-golf-scorecard/ |
 | 30 | Which golf stats to track as a beginner | what golf stats should i track | Informational | Three numbers (score vs par per hole, putts, penalty strokes) and what each one tells you, worked through on a real exported round, instead of the 20-stat lists aimed at single-digit players | 5.8 | open | /apps/golf-caddie/guides/golf-stats-to-track/ |
 | 31 | Net double bogey explained | net double bogey | Informational | One worked card showing the per-hole maximum for handicap posting with real numbers, sourced from the USGA and R&A Rules of Handicapping; link to #7 | 5.6 | open | /apps/golf-caddie/guides/net-double-bogey/ |
-| 26 | Golf Caddie vs Birdie (Simple Golf Scorecard) | birdie golf scorecard app | Comparison | Birdie is the scorecard app AI answers named most often for our exact prompts (October baseline), and the App Store shows it in "You Might Also Like" on Golf Caddie's listing. An honest side by side of two no-GPS, no-subscription scorecards: Birdie scores 1 to 4 players, Golf Caddie scores one golfer from the watch, Siri, and the Lock Screen | 7.0 | drafted | /apps/golf-caddie/guides/golf-caddie-vs-birdie/ |
-| 29 | Golf scorecard app with no ads | golf scorecard app no ads | Commercial | A two-minute check any golfer can run on the App Store before downloading: the "Contains: Advertising" line in the age rating and "ad-free" listed as a paid perk, with 8 apps' listings checked that week | 6.7 | drafted | /apps/golf-caddie/guides/golf-scorecard-app-no-ads/ |
-| 27 | Golf Caddie vs Golf Pad | golf pad alternative | Comparison | Golf Pad's free GPS is its strength (22,000+ App Store ratings); a dated free vs paid breakdown for golfers who only want the score, the same honest format as the other comparisons | 6.3 | drafted | /apps/golf-caddie/guides/golf-caddie-vs-golf-pad/ |
+| 37 | How to keep score in match play | how to keep score in match play | Informational | A worked card for holes won, lost, and halved ("2 up", "dormie", "3 and 2") cited to Rule 3.2, plus how to keep your own stroke score at the same time | 5.1 | open | /apps/golf-caddie/guides/match-play-scoring/ |
+| 33 | What is a good golf score? | what is a good golf score | Informational | The USGA's own WHS statistics (year-end 2025: average Handicap Index 14.0 men, 28.8 women; full distribution) turned into what a good score means at each level, with the caveat that only golfers who post scores are counted. Most results quote one unsourced "average score" | 6.3 | drafted | /apps/golf-caddie/guides/what-is-a-good-golf-score/ |
+| 28 | Golf Caddie vs SwingU | swingu alternative | Comparison | SwingU is a GPS and scorecard app with 136,000+ US ratings that AI answers name for scorecard prompts; its listing says "Contains: Advertising" and offers Plus, Premium, and Pro plans (checked 2026-11-30). A dated who-needs-which, checked on its own site | 6.2 | drafted | /apps/golf-caddie/guides/golf-caddie-vs-swingu/ |
+| 10 | Stableford scoring explained | stableford scoring explained | Informational | Points table, handicap strokes by stroke index, and a worked 18-hole example converted from an ordinary stroke-play scorecard | 5.9 | drafted | /apps/golf-caddie/guides/stableford-scoring-explained/ |
+| 26 | Golf Caddie vs Birdie (Simple Golf Scorecard) | birdie golf scorecard app | Comparison | Birdie is the scorecard app AI answers named most often for our exact prompts (October baseline), and the App Store shows it in "You Might Also Like" on Golf Caddie's listing. An honest side by side of two no-GPS, no-subscription scorecards: Birdie scores 1 to 4 players, Golf Caddie scores one golfer from the watch, Siri, and the Lock Screen | 7.0 | published | /apps/golf-caddie/guides/golf-caddie-vs-birdie/ |
+| 29 | Golf scorecard app with no ads | golf scorecard app no ads | Commercial | A two-minute check any golfer can run on the App Store before downloading: the "Contains: Advertising" line in the age rating and "ad-free" listed as a paid perk, with 8 apps' listings checked that week | 6.7 | published | /apps/golf-caddie/guides/golf-scorecard-app-no-ads/ |
+| 27 | Golf Caddie vs Golf Pad | golf pad alternative | Comparison | Golf Pad's free GPS is its strength (22,000+ App Store ratings); a dated free vs paid breakdown for golfers who only want the score, the same honest format as the other comparisons | 6.3 | published | /apps/golf-caddie/guides/golf-caddie-vs-golf-pad/ |
 | 18 | What circles and squares mean on a golf scorecard | golf scorecard circles and squares | Informational | An annotated real scorecard (circles for birdies, squares for bogeys, double marks) that most explanations describe only in text | 6.4 | published | /apps/golf-caddie/guides/golf-scorecard-circles-and-squares/ |
 | 13 | Export golf scores to a spreadsheet and analyze them with AI | export golf scores to excel | Informational | A column-by-column guide to the CSV export plus example questions to ask an AI assistant about your rounds | 7.0 | published | /apps/golf-caddie/guides/export-golf-scores-spreadsheet/ |
 | 17 | Log golf as a workout on Apple Watch | apple watch golf workout | Informational | How golf rounds get into Apple Health (Workout app vs a scorecard app's Health setting), what each records, and the battery cost of each, using Apple's docs and the app's own settings | 6.8 | published | /apps/golf-caddie/guides/apple-watch-golf-workout/ |
@@ -54,7 +58,7 @@ Search potential is a judgment call (no paid keyword tools). Re-score once Searc
 | 4 | Golf scorecard app with no account | golf scorecard app no account | Commercial | What sign-up-free means in practice (where rounds are stored, backup, export, privacy) and how to check any app before downloading | 7.5 | published | /apps/golf-caddie/guides/golf-scorecard-app-no-account/ |
 | 5 | How to track putts | how to track putts in golf | Informational | What counts as a putt (fringe, chips with putter), putts per round and per GIR benchmarks from cited sources, and a simple per-hole tracking routine | 7.1 | published | /apps/golf-caddie/guides/how-to-track-putts/ |
 
-**Next up (ranked by download intent):** #28 Golf Caddie vs SwingU, then #34 vs GolfLogix. #3 (best simple scorecard apps for Apple Watch) stays first in value but waits on the owner's hands-on testing. Then the informational group: #33, #7, #20, #32, #10, #23, #30, #31.
+**Next up (ranked by download intent):** #35 Golf Caddie vs Golf GameBook. #34 GolfLogix waits until someone checks in the app what stays free after the first nine holes (its listing and site only describe Premium). #3 waits on the owner's hands-on testing. Then the informational group: #38, #7, #36, #20, #32, #23, #30, #31, #37. Scoring-basics pages are earning: the circles-and-squares guide had 669 impressions and 8 clicks in 28 days (StoRank brief 2026-12-07), second only to the prices guide.
 
 **Prices guide (#19) and the premium query:** Search Console shows it ranks for "what features justify paying for a premium golf scoring app?" (63 impressions, position 4.4, 0 clicks, StoRank brief 2026-11-30) and at position 1 for "which golf apps let me try advanced features before subscribing?". StoRank's `seo-weekly` changed its title, meta description, and answer box on 2026-11-30 (logged as pending). Don't change it again before the StoRank brief around 2026-12-28 judges it. Checked 2026-11-24 and dropped: "Caddie HQ" (no App Store app by that name found) and "Scoring Zone" (a short-game practice app with 9 ratings, not a scorecard competitor). "Caddie HQ alternatives" still shows in Search Console (22 impressions, position 7.2), but no matching golfer-facing app was found, so it stays dropped.
 
@@ -123,6 +127,7 @@ Target query first, then related queries the page should also answer (AI search 
 - **Checked 2026-11-02:** Premium $99.99/yr or $19.99/mo (7-day trial), $7.99/wk (no trial) on [18birdies.com/premium](https://18birdies.com/premium/). Free tier includes Apple Watch scoring (App Store free list). Account requirement not stated on the pages checked, so the page doesn't claim it. Drafted as /apps/golf-caddie/guides/golf-caddie-vs-18birdies/; re-check prices each January.
 
 ### 10. Stableford scoring explained
+- **Drafted 2026-12-07** as /apps/golf-caddie/guides/stableford-scoring-explained/. Points table checked against the R&A's Rule 21.1b table image; stroke index from the R&A Rules of Handicapping Appendix E. Worked example round labeled as an example; includes an export formula (`=MAX(0, 2 - M2)`).
 - **Related queries:** stableford points table; modified stableford; how many points is good in stableford.
 - **Information gain:** a worked conversion from a stroke-play card to Stableford points, including handicap strokes by stroke index.
 - **Score:** impact 5, fit 5 (Golf Caddie records strokes; it doesn't score Stableford. Explain how to convert by hand), search 8, resources 8.
@@ -240,6 +245,7 @@ Target query first, then related queries the page should also answer (AI search 
 - **Drafted 2026-11-30** as /apps/golf-caddie/guides/golf-caddie-vs-golf-pad/. Re-check prices each January.
 
 ### 28. Golf Caddie vs SwingU
+- **Drafted 2026-12-07** as /apps/golf-caddie/guides/golf-caddie-vs-swingu/. Checked 2026-12-07 on swingu.com: Basic free; Plus $59.99 billed annually ($4.99/mo); Pro $99.99 billed annually ($8.33/mo). Free: GPS, scorecard (score and putts), handicap estimate, shot tracking, Golf Genius events, Apple Watch distances and scoring for a group. Penalties are in Plus's enhanced scorecard (listing). No trial confirmed; account requirement not stated (registered users get a partner-promotions newsletter), so neither is claimed.
 - **Related queries:** swingu pro worth it; swingu apple watch; swingu free features.
 - **Score:** impact 6, fit 6, search 5, resources 6.
 - **Checked 2026-11-24:** SwingU Golf GPS by Golf Genius (id332116103, 130,000+ ratings), a GPS and scorecard app. Nothing else verified yet.
@@ -270,15 +276,37 @@ Target query first, then related queries the page should also answer (AI search 
 - **Careful:** one page with a front 9 and back 9 card, not one page per course. Link to #2 for how to fill it in.
 
 ### 33. What is a good golf score?
+- **Drafted 2026-12-07** as /apps/golf-caddie/guides/what-is-a-good-golf-score/. usga.org blocks automated reads, so the owner saved the USGA's U.S. Handicapping Statistics page (whs-stats.html) as a PDF: 3.68M golfers with a Handicap Index (3.03M men, 0.65M women), average 14.0 men and 28.8 women as of year-end 2025, full distribution by range. Best 8 of 20 from R&A Rule 5.2; Course Handicap from R&A Rule 6 (formula not quoted: it's an image on randa.org). Re-check the USGA page each January for the new year-end figures.
 - **Related queries:** average golf score for 18 holes; good score for a beginner golfer; average golf handicap.
 - **Information gain:** primary data from the USGA's 2024 Golf Scorecard (average Handicap Index 14.2 for men and 28.7 for women, per search results on 2026-11-30; open the USGA page and check for a 2025 edition before writing), turned into score-vs-par targets by level. Say plainly that golfers with a handicap are a subset who score better than golfers overall. Most results quote one unsourced average.
 - **Score:** impact 5, fit 6, search 9, resources 7.
 - **Careful:** the National Golf Foundation's "about 94" average appears in secondary sources; cite it only if the NGF's own page confirms it. Link to #7 (handicap) and #2.
 
 ### 34. Golf Caddie vs GolfLogix
+- **Checked 2026-12-07 (listing v9.1.8 and golflogix.com):** Premium $69.99/yr, $13.99/mo, $6.99/wk on the site; listing IAPs also name Plus and Champion memberships. "Try all Premium features free on your first 9 holes." The site lists scoring, stats, handicap, and Apple Watch under Premium; what stays free afterwards isn't documented, so the page waits. Age rating 13+, "Contains: Advertising", Social Media, Location Sharing; requires iOS 18.0.
 - **Related queries:** golflogix premium cost; golflogix apple watch; golflogix free vs paid.
 - **Information gain:** a dated free vs paid breakdown for golfers who only want the score. GolfLogix (id322399059, 110,000+ US ratings) appears in "You Might Also Like" on Golf Caddie's own App Store listing (2026-11-30).
 - **Score:** impact 6, fit 6, search 6, resources 6. Nothing about its plans verified yet; check its site and listing the week it's written.
+
+### 35. Golf Caddie vs Golf GameBook
+- **Related queries:** golf gamebook premium; golf gamebook apple watch; golf gamebook free vs paid.
+- **Information gain:** a dated free vs paid breakdown for golfers who only want the score. Golf GameBook (id409307935, 2,330 US ratings, checked 2026-12-07) is in "You Might Also Like" on Golf Caddie's listing.
+- **Score:** impact 6, fit 6, search 5, resources 6. Verify plans, ads, and watch scoring on its site and listing the week it's written.
+
+### 36. Do gimmes count in golf?
+- **Related queries:** what is a gimme in golf; can you take gimmes in stroke play; gimme for handicap.
+- **Information gain:** what to write on the card when you pick up, with citations: stroke play requires holing out (Rule 3.3c), match play allows concessions (Rule 3.2b), and the Rules of Handicapping's "most likely score" for holes not finished. Most results only argue etiquette.
+- **Score:** impact 5, fit 7, search 7, resources 8.
+
+### 37. How to keep score in match play
+- **Related queries:** what does dormie mean; what does 3 and 2 mean in golf; match play scoring explained.
+- **Information gain:** a worked card of holes won, lost, and halved with the running status ("2 up", "dormie", "3 and 2"), cited to Rule 3.2, and how to keep your own stroke score alongside.
+- **Score:** impact 4, fit 4 (Golf Caddie scores one golfer's strokes, not a match), search 8, resources 7.
+
+### 38. How to score a lost ball or out of bounds
+- **Related queries:** stroke and distance penalty; local rule E-5 explained; how many strokes for out of bounds.
+- **Information gain:** a worked hole for each option (re-tee under stroke and distance, Rule 18.2; drop under Local Rule E-5 when the Committee adopts it) with the exact score to write, plus counting it in an app's penalty counter. Keep the general penalty table on #2 and link to it.
+- **Score:** impact 6, fit 7, search 8, resources 8. Source: the R&A's Rules of Golf pages (randa.org reads fine; checked 2026-12-07).
 
 ## Topic clusters and internal links
 
@@ -291,6 +319,9 @@ Target query first, then related queries the page should also answer (AI search 
 
 | Topic | Page | Published |
 |---|---|---|
+| Golf Caddie vs Birdie | /apps/golf-caddie/guides/golf-caddie-vs-birdie/ | 2026-12-01 |
+| Golf scorecard app with no ads | /apps/golf-caddie/guides/golf-scorecard-app-no-ads/ | 2026-12-01 |
+| Golf Caddie vs Golf Pad | /apps/golf-caddie/guides/golf-caddie-vs-golf-pad/ | 2026-12-01 |
 | What circles and squares mean on a golf scorecard | /apps/golf-caddie/guides/golf-scorecard-circles-and-squares/ | 2026-11-25 |
 | Log golf as a workout on Apple Watch | /apps/golf-caddie/guides/apple-watch-golf-workout/ | 2026-11-25 |
 | Export golf scores to a spreadsheet | /apps/golf-caddie/guides/export-golf-scores-spreadsheet/ | 2026-11-25 |

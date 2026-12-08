@@ -1,6 +1,6 @@
 ---
 title: "Arccos alternative without a membership: Golf Caddie vs Arccos"
-html_title: "Arccos Alternative Without a Membership | Golf Caddie"
+html_title: "Arccos Alternative: No Sensors or Yearly Fee | Golf Caddie"
 description: "Want an Arccos alternative without sensors or a $199.99 yearly fee? Golf Caddie keeps score on iPhone free, with Apple Watch scoring for a one-time price."
 permalink: /apps/golf-caddie/guides/golf-caddie-vs-arccos/
 image: /assets/og/golf-caddie-vs-arccos.png
