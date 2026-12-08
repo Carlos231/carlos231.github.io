@@ -93,12 +93,6 @@ On the App Store, Golfshot's developer-declared privacy label lists Location, Co
 
 An app with GPS, handicap posting, tee-time deals, and ads needs more data, so a longer label is expected. It's still worth a look before you download: scroll to "App Privacy" on any App Store page. Our guide to [golf scorecard apps with no account](/apps/golf-caddie/guides/golf-scorecard-app-no-account/) explains how to read it.
 
-## What about battery on Apple Watch?
-
-Golfshot says an Apple Watch with its app gets you through a full round, and that you'll charge it every night. Its App Store listing also notes that GPS running in the background on your iPhone "can dramatically decrease battery life." {{ gc.short_name }} doesn't use GPS at all, on the watch or the iPhone.
-
-If your watch is older, or your battery health has dropped, that difference matters more. Our guide to [Apple Watch battery for 18 holes](/apps/golf-caddie/guides/apple-watch-battery-golf-round/) covers what drains it and the settings that help.
-
 ## Which should you choose?
 
 Stay with Golfshot if you use its GPS yardages, automatic shot tracking, Strokes Gained, or GHIN posting. Choose {{ gc.short_name }} if you only want your score, with no ads, no account, no GPS, and one payment instead of a yearly plan. Try {{ gc.short_name }} Pro free for {{ gc.pricing.trial_days }} days: there's nothing to cancel.

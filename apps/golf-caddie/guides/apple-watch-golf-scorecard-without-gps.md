@@ -17,7 +17,7 @@ answer: >-
 
 faq:
   - q: "Will a scorecard app drain my Apple Watch battery?"
-    a: "A scorecard-only app is lighter than a GPS app because it doesn't track your location. Golf Caddie doesn't run GPS at all. Its optional Apple Health setting has two modes: **Save Summary** logs the round when you end it, with no battery impact, while **Full Session** runs a live Watch workout for heart rate and calories, which uses the most battery."
+    a: "A scorecard-only app doesn't track your location the way a GPS app does, and Golf Caddie doesn't run GPS at all. How long your watch lasts still depends on its model, its battery health, and your settings, such as whether a [workout](/apps/golf-caddie/guides/apple-watch-golf-workout/) is running. [Apple Watch battery for 18 holes](/apps/golf-caddie/guides/apple-watch-battery-golf-round/) covers what drains it."
   - q: "Do I need my iPhone on the course?"
     a: "Keep your iPhone in your bag or cart. With Golf Caddie, the Watch and iPhone score the same round and sync over Bluetooth as you play. With Pro, the round also shows on your [iPhone Lock Screen](/apps/golf-caddie/guides/golf-scorecard-lock-screen/)."
   - q: "Can I use a rangefinder or GPS watch alongside it?"
@@ -58,11 +58,11 @@ On the Watch, that means a small screen with a few buttons per hole and nothing 
 
 ## Why would you skip GPS on your Apple Watch?
 
-Most golfers skip GPS for battery, speed, or simplicity. A GPS app tracks your location all round, which costs battery. It also needs the right course map, and often an account and a subscription. If you only want an accurate score, a scorecard-only app is faster to start and has less to go wrong.
+Golfers skip GPS for battery, speed, or simplicity. A GPS app tracks your location all round, needs the right course map, and often asks for an account and a subscription. If you only want an accurate score, a scorecard-only app is faster to start and has less to go wrong.
 
 Common reasons:
 
-- **Battery.** Tracking your location for a whole round uses battery. Golf Caddie [doesn't run GPS]({{ gc.urls.page }}#faq), so scoring stays light. More in [Apple Watch battery for 18 holes](/apps/golf-caddie/guides/apple-watch-battery-golf-round/).
+- **Battery.** Tracking your location for a whole round uses battery, and Golf Caddie [doesn't run GPS]({{ gc.urls.page }}#faq). What drains a watch during a round is covered in [Apple Watch battery for 18 holes](/apps/golf-caddie/guides/apple-watch-battery-golf-round/).
 - **No signal or no course map.** A scorecard-only app works the same on a municipal nine, a course abroad, or a field with no reception.
 - **Fewer taps, less phone time.** You add a stroke and move on. Nothing else on the screen competes for your attention.
 - **Privacy.** No location history and, with Golf Caddie, no account.

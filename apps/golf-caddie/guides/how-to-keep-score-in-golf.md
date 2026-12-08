@@ -101,9 +101,9 @@ A hole in one is an ace, whatever the par. On a par 3 it's also an eagle; on a p
 
 ## How do you track your score against par during a round?
 
-Keep a running total of strokes over or under par after each hole, instead of adding the raw numbers. After a bogey, a par, and a bogey, you're "plus two" (+2). It's easier to follow than a growing total, and it's how scores are shown on TV and on most scoreboards. For what counts as a good total, see [what is a good golf score](/apps/golf-caddie/guides/what-is-a-good-golf-score/).
+Keep a running total of strokes over or under par after each hole, instead of adding the raw numbers. After a bogey, a par, and a bogey, you're "plus two" (+2). It's easier to follow than a growing total, and it's how scores are shown on TV and on most scoreboards.
 
-In the example above, the round so far is 14 strokes on holes with a total par of 12, so you're at +2. A birdie on the next hole would bring you back to +1. Some games score each hole in points instead, where a bad hole can't cost more than a few: see [Stableford scoring explained](/apps/golf-caddie/guides/stableford-scoring-explained/).
+In the example above, the round so far is 14 strokes on holes with a total par of 12, so you're at +2. A birdie on the next hole would bring you back to +1. For what counts as a good total, see [what is a good golf score](/apps/golf-caddie/guides/what-is-a-good-golf-score/). Some games score each hole in points instead, where a bad hole can't cost more than a few: see [Stableford scoring explained](/apps/golf-caddie/guides/stableford-scoring-explained/).
 
 ## Can you keep score in an app instead of on paper?
 

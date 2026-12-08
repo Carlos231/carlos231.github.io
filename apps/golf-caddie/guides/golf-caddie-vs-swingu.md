@@ -77,7 +77,7 @@ When you only keep your own score and want nothing else on the screen. {{ gc.sho
 
 {% include screenshot.html file="04-just-golf" alt="Golf Caddie scoring hole 6, a par 3 at Pebble Beach, with separate counters for strokes, putts, and penalties and a round total of 28, 5 over par" caption="Strokes, putts, and penalties on every hole, free on iPhone." %}
 
-There's no sign-up, no newsletter, and nothing to dismiss before you tee off. The phrases for voice scoring are in [keep score in golf with Siri](/apps/golf-caddie/guides/keep-score-in-golf-with-siri/).
+There's no sign-up, no newsletter, and nothing to dismiss before you tee off. The phrases for voice scoring are in [keep score in golf with Siri](/apps/golf-caddie/guides/keep-score-in-golf-with-siri/). Rounds can also go to Apple Health as a golf workout, free: see [log golf as a workout on Apple Watch](/apps/golf-caddie/guides/apple-watch-golf-workout/).
 
 ## Which should you choose?
 
