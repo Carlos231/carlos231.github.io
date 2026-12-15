@@ -154,3 +154,17 @@ Search Console limits indexing requests per day. Do the seven above first; if it
 64 page views and 7 App Store taps (about 1 in 9). Taps: `app-store-guide-inline` 5, `app-store-guide-bottom` 2; none from the home or app page (6 views between them). Referrers: Google 40, direct or unknown 20, chatgpt.com 2 (home and app page). Top pages: prices guide 15, circles and squares 15, 9 holes 4.
 
 **Event names changed 2026-12-07:** every App Store button now sends `app-store-<placement><page url>`, e.g. `app-store-guide-inline/apps/golf-caddie/guides/golf-scorecard-app-no-account/`, because GoatCounter keeps one title per event name and couldn't say which page a tap came from. Taps before the change sit under the old names. From the next export, rank pages and page types (comparison, how-to, scoring basics) by taps per view; that's the signal closest to downloads. App Store Connect campaigns and Web Referrer still show 0 (under Apple's 5-download threshold).
+
+## Weekly check, 2026-12-14 (StoRank brief)
+
+**28 days to 2026-12-11:** 37 clicks, 3,794 impressions, 114 queries in the top 10 (2026-12-07: 30, 2,880, 102). Average position 14.3 as new pages start low.
+
+**Early reads on shipped fixes (windows still include pre-change days):** prices guide 6 → 13 clicks, 768 → 1,035 impressions since its 2026-12-01 change; 18Birdies 1 → 2 clicks; Arccos 1 → 2 clicks, and "arccos alternative" moved from position 36 to 15. Judge on the planned dates.
+
+**No StoRank fixes this week:** every under-earning page was changed within 21 days (Fable's guide). Circles and squares stays held; re-propose on 2026-12-22.
+
+**SEO checks failed on 2026-12-08:** lychee flagged the USGA statistics link in the good-golf-score guide (usga.org returns 403 to bots; the page works in a browser). Proposed fix: exclude `^https://www\.usga\.org/` in `lychee.toml`, as is done for the App Store. CI config, so it waits for the owner's OK.
+
+**New pages (request indexing once after deploy):**
+1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-golf-gamebook/`
+2. `https://carlos231.github.io/apps/golf-caddie/guides/lost-ball-out-of-bounds-score/`

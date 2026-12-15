@@ -64,7 +64,7 @@ reviewer's name and date, if you have their OK to quote it.
 
 ## What can you do from the Lock Screen, and what needs the app?
 
-You can do the scoring: add or take back strokes, putts, and penalties on the current hole, and move to the next hole. Starting a round, changing a hole's par, fixing an earlier hole, and ending the round happen in the app, or on Apple Watch where the watch supports it.
+You can do the scoring: add or take back strokes, putts, and [penalties](/apps/golf-caddie/guides/lost-ball-out-of-bounds-score/) on the current hole, and move to the next hole. Starting a round, changing a hole's par, fixing an earlier hole, and ending the round happen in the app, or on Apple Watch where the watch supports it.
 
 | Task | Lock Screen | In the app |
 |---|---|---|

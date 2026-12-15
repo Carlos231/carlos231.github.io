@@ -65,7 +65,7 @@ Quick Start rounds are named "Quick Round". If you want the course name and exac
 
 ## How do you add strokes, putts, and penalties by voice?
 
-Say "Add a stroke in {{ gc.short_name }}" after each shot, "Add a putt in {{ gc.short_name }}" for each putt, and "Add a penalty in {{ gc.short_name }}" for a penalty stroke. Siri confirms each one with the running count, for example "Stroke added. Hole 4: 2 strokes." Say "Next hole in {{ gc.short_name }}" when you walk off the green.
+Say "Add a stroke in {{ gc.short_name }}" after each shot, "Add a putt in {{ gc.short_name }}" for each putt, and "Add a penalty in {{ gc.short_name }}" for [a penalty stroke](/apps/golf-caddie/guides/lost-ball-out-of-bounds-score/). Siri confirms each one with the running count, for example "Stroke added. Hole 4: 2 strokes." Say "Next hole in {{ gc.short_name }}" when you walk off the green.
 
 The replies follow the same pattern:
 

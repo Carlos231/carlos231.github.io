@@ -23,4 +23,7 @@ exclude = [
   '^https://fonts\.gstatic\.com/?$',
   # App Store blocks or rate-limits CI runners; checked by hand instead.
   '^https://apps\.apple\.com/',
+  # usga.org returns 403 to automated requests (the pages work in a browser);
+  # checked by hand instead. Added 2026-12-14.
+  '^https://www\.usga\.org/',
 ]

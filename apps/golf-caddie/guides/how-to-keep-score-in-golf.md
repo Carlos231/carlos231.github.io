@@ -63,7 +63,7 @@ A few cases golfers often ask about:
 
 ## How do penalty strokes work?
 
-Penalty strokes are added to your score when a rule costs you, most often for a lost ball, a ball out of bounds, or taking relief from water. Each of these common situations costs one penalty stroke. Penalty strokes count exactly like swings: add them to that hole's total.
+Penalty strokes are added to your score when a rule costs you, most often for a lost ball, a ball [out of bounds](/apps/golf-caddie/guides/lost-ball-out-of-bounds-score/), or taking relief from water. Each of these common situations costs one penalty stroke. Penalty strokes count exactly like swings: add them to that hole's total.
 
 | Situation | Penalty | What you do next | Rule |
 |---|---|---|---|
