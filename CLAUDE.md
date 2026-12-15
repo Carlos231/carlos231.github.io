@@ -12,7 +12,7 @@ Jekyll site on GitHub Pages (https://carlos231.github.io) marketing the iOS + wa
 - Never invent facts, features, reviews, ratings, testimonials, or stats. If a fact isn't in a source, ask.
 - The single source of truth for app facts (IDs, URLs, prices, requirements, free/Pro features) is `_data/golf_caddie.yml`. Pages, schema, and `llms.txt` render from it; don't hardcode these values.
 - Never add `aggregateRating` or review markup to schema.
-- The app's source code is at `/Users/carlos/Projects/GolfStrokeCounter` (read-only). Check app facts in its `README.md` and `REQUIREMENTS.md` first. Open the source only when the docs are silent or conflict with the data file (e.g. the README lists Apple Health under Pro, but Save Summary workouts are free per the source, checked 2026-10-18).
+- The app's source code is at `../GolfStrokeCounter` (sibling folder of this repo) (read-only). Check app facts in its `README.md` and `REQUIREMENTS.md` first. Open the source only when the docs are silent or conflict with the data file (e.g. the README lists Apple Health under Pro, but Save Summary workouts are free per the source, checked 2026-10-18).
 - Battery: not a lead point (owner, 2026-11-14). No battery claims outside the battery guide until the owner runs a measured test (see the TODO in that guide). The battery guide may keep the owner's first-hand note (their Apple Watch SE lasts 18 holes), with no percentages or lab-style claims.
 - Positioning: use the ranked Key differentiators in `.agents/product-marketing.md` (Differentiation) and its say-it-once Learning. Every marketing skill reads that file first.
 - Page jobs (don't blur them): `/` is the iPhone stroke and putt counter pitch; `/apps/golf-caddie/` is the Apple Watch and pay-once pitch with pricing; `/apps/golf-caddie/help/` is how-to and support. Keyword map in `content-backlog.md`.
@@ -36,6 +36,13 @@ Jekyll site on GitHub Pages (https://carlos231.github.io) marketing the iOS + wa
 - Show before → after for any existing page copy you rewrite, before rewriting it.
 - No mass-generated pages. Every page must be genuinely useful to a golfer.
 - Free tooling only. Added CI time stays under 15 minutes. Ask before adding dependencies or changing CI.
+
+## Public repo: what never gets committed
+This repo is public on GitHub, so files excluded from the site are still readable there (security audit 2026-12-14).
+- Never commit credentials or keys of any kind. The Search Console key lives in `~/.config/storank/`, outside the repo.
+- Never commit raw App Store Connect figures (downloads, conversion, proceeds, in-app purchases, App Store impressions). Keep them in `marketing/private/` (git-ignored, stays on the owner's Mac) and refer to that file from tracked notes. Search Console totals and GoatCounter counts in `marketing/seo-tracking.md` are fine.
+- Analytics exports (GoatCounter, Search Console) and owner-supplied PDFs stay outside the repo or in `marketing/private/`.
+- Use relative paths (`../GolfStrokeCounter`, `../storank`), not absolute paths with the owner's username.
 
 ## Unpublished working files
 These must never be published. Keep them in `exclude:` in `_config.yml` (dot-folders like `.agents/`, `.claude/`, `.github/` are excluded by Jekyll automatically):

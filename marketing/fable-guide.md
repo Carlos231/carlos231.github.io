@@ -13,7 +13,7 @@ These are the rules and priorities set by Claude Fable 5.2 (`claude-fable-5-2`).
 ## Fable's rules
 
 **Downloads come first**
-- The App Store listing reaches about 90× more people than the site (about 7,200 App Store impressions against about 80 Google impressions in the period checked on 2026-11-14). Listing work (promotional text, keywords, screenshot order, later a preview video) comes before more site work.
+- The App Store listing reaches about 90× more people than the site (App Store impressions against Google impressions in the period checked on 2026-11-14; figures in `marketing/private/`, which is never committed). Listing work (promotional text, keywords, screenshot order, later a preview video) comes before more site work.
 - Rank topics by how close the searcher is to downloading: app and feature searches first, informational golf topics last.
 - Judge pages by App Store taps per page (GoatCounter), not by traffic alone.
 
