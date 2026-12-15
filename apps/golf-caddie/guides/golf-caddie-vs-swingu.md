@@ -83,7 +83,7 @@ There's no sign-up, no newsletter, and nothing to dismiss before you tee off. Th
 
 Stay with SwingU if you use its free GPS, play Golf Genius events, keep score for your group, or want strokes gained and lessons. Choose {{ gc.short_name }} if you keep your own score, want no ads and no tracking, and would rather pay once than every year for the extras.
 
-Try {{ gc.short_name }} Pro free for {{ gc.pricing.trial_days }} days: there's nothing to cancel. Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/).
+Try {{ gc.short_name }} Pro free for {{ gc.pricing.trial_days }} days: there's nothing to cancel. Comparing more apps? See {{ gc.short_name }} vs [18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/), [Golf Pad](/apps/golf-caddie/guides/golf-caddie-vs-golf-pad/), [Golfshot](/apps/golf-caddie/guides/golf-caddie-vs-golfshot/), [Golf GameBook](/apps/golf-caddie/guides/golf-caddie-vs-golf-gamebook/), or [Birdie](/apps/golf-caddie/guides/golf-caddie-vs-birdie/).
 
 {% comment %}
 TODO(owner): first-hand note. If you've used SwingU, add one line about what you noticed on the course. Real
