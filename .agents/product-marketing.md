@@ -23,7 +23,7 @@
 | Trial | 14 days (`GolfShared.trialDays`), started in-app, stored in iCloud; no App Store purchase, so no card |
 | Watch without iPhone | Scores on the watch with the iPhone left in the golf bag, then syncs (owner-confirmed 2026-11-08). Out of range, changes are queued and sync on reconnect (app REQUIREMENTS §4.1). Rounds can start on the watch (Quick Start). Trial, club distances, pars, and settings are set on the iPhone |
 | Siri phrases (exact) | "Start a quick round in Golf Caddie" (18 holes; "Start a front 9 holes / back 9 holes round in Golf Caddie"), "Add a stroke / Add a putt / Add a penalty in Golf Caddie", "Next hole in Golf Caddie", "What hole am I on in Golf Caddie", "What is my score / round score in Golf Caddie", "What is my hole score in Golf Caddie" |
-| App source | `/Users/carlos/Projects/GolfStrokeCounter` (Siri: `Logic/GolfIntents.swift`; Pro gating: `StoreKitManager.hasAccess`) |
+| App source | `../GolfStrokeCounter` (sibling folder of this repo) (Siri: `Logic/GolfIntents.swift`; Pro gating: `StoreKitManager.hasAccess`) |
 | Download link (website) | `https://apps.apple.com/app/apple-store/id6760603837?pt=128660093&ct=Website&mt=8` |
 | Support | carlosbuilds@icloud.com |
 | Website | https://carlos231.github.io/apps/golf-caddie/ |

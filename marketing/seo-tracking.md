@@ -46,7 +46,7 @@ Also inspect the old URL `/apps/golf-caddie/guides/apple-watch-golf-without-ipho
 | Impressions and clicks per page | Search Console → Performance → Pages | About 80 impressions and 2 clicks in 3 months | Home page showing for "stroke counter" and "putt counter" queries; app page for "scorecard" and "apple watch" queries, without the two swapping |
 | Taps on App Store links per page | GoatCounter events (`app-store-*`), once `goatcounter_code` is set | None (no analytics before) | Which page and which button placement gets taps; tap rate per page view |
 | Downloads from the site | App Store Connect → Analytics → Acquisition → Campaigns (`Website`, `Guides`) | "Not Enough Data" | Either campaign passing Apple's 5-download threshold |
-| Product page conversion | App Store Connect → Analytics → Acquisition | 69 first-time downloads from 408 product page views in the period shared 2026-11-08 | Conversion holding or rising as site traffic grows |
+| Product page conversion | App Store Connect → Analytics → Acquisition | Figures for the period shared 2026-11-08 are in `marketing/private/app-store-connect.md` (never committed) | Conversion holding or rising as site traffic grows |
 | Referring sites | Search Console → Links; GoatCounter referrers | App Store listing only | Each directory or forum post that sends a visitor |
 
 Decision rule: if indexed pages have not grown by the 8-week mark, the cause is authority, not content. Stop editing pages and put all effort into links.
