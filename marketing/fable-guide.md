@@ -51,14 +51,14 @@ These are the rules and priorities set by Claude Fable 5.2 (`claude-fable-5-2`).
 - Build, check (`check-site.py`, 0 failures), and screenshot every new or changed page at phone and desktop widths before handing it over.
 - Show the owner before → after for any live copy before rewriting it.
 
-## Status of Fable's top 10 fixes (2026-12-07)
+## Status of Fable's top 10 fixes (updated 2026-12-14)
 
 | # | Fix | Status |
 |---|---|---|
-| 1 | App Store listing work (promotional text, keywords, screenshot order, later a preview video) | Open: check with the owner what's live |
+| 1 | App Store listing work (promotional text, keywords, screenshot order, later a preview video) | Open: owner reports not started (2026-12-14) |
 | 2 | Rebuild the app page's first screen | Done 2026-11-14 |
 | 3 | Analytics with App Store tap tracking; tag the Smart App Banner | Done; taps tracked per page since 2026-12-07 |
-| 4 | Earn links: AlternativeTo and app directories, Reddit, golf forums, GitHub profile | Open: drafts are ready, none posted yet as far as the notes show |
+| 4 | Earn links: AlternativeTo and app directories, Reddit, golf forums, GitHub profile | Open: none posted yet (owner, 2026-12-14); drafts ready in `marketing/backlink-drafts.md` |
 | 5 | Stop look-alike guides, merge overlaps, cut boilerplate | Done; the owner replaced the pause with three distinct pages a week |
 | 6 | QR code for desktop visitors | Done |
 | 7 | Separate the home page from the app page | Done |
