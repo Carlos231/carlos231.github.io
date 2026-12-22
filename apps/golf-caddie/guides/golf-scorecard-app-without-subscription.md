@@ -5,7 +5,7 @@ description: "Looking for a golf scorecard app without a subscription? One-time 
 permalink: /apps/golf-caddie/guides/golf-scorecard-app-without-subscription/
 image: /assets/og/golf-scorecard-app-without-subscription.png
 date: 2026-10-22
-last_modified_at: 2026-10-27
+last_modified_at: 2026-12-21
 
 answer: >-
   Yes. Golf Caddie is a golf scorecard app with no subscription: the iPhone
@@ -49,7 +49,7 @@ cta_heading: "Free to start. Pro is yours to keep."
 
 Yes. Several scorecard-first apps sell a one-time upgrade instead of a subscription, and {{ gc.short_name }} is one of them. The iPhone scorecard is free with unlimited rounds. Pro, which adds Apple Watch scoring, Siri, and the Lock Screen Live Activity, is a single ${{ gc.pricing.pro_price }} purchase (US price). You pay once and keep it.
 
-Many golf GPS apps sell their premium features as a subscription, often monthly or yearly. That model makes sense when the app keeps delivering a service, like course maps or shot analysis. A scorecard doesn't need one: once it's on your phone, it works. For real examples with prices checked in November 2026, see [{{ gc.short_name }} vs TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/) and [{{ gc.short_name }} vs 18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/).
+Many golf GPS apps sell their premium features as a subscription, often monthly or yearly. That model makes sense when the app keeps delivering a service, like course maps or shot analysis. A scorecard doesn't need one: once it's on your phone, it works. For real examples with prices checked in November 2026, see [{{ gc.short_name }} vs TheGrint](/apps/golf-caddie/guides/golf-caddie-vs-thegrint/) and [{{ gc.short_name }} vs 18Birdies](/apps/golf-caddie/guides/golf-caddie-vs-18birdies/). In some apps the scorecard itself is paid: [Blue Tees GAME charges a yearly fee to keep score](/apps/golf-caddie/guides/golf-caddie-vs-blue-tees/) (checked December 2026).
 
 {% include download-cta.html %}
 

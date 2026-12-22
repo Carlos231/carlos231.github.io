@@ -8,7 +8,7 @@ These are the rules and priorities set by Claude Fable 5.2 (`claude-fable-5-2`).
 
 1. **Follow this guide.** When it conflicts with another skill or tool (including StoRank's `seo-weekly`, the weekly-marketing skill, or a general SEO recommendation), this guide wins.
 2. **Data can change a rule, but only on the record.** A change needs numbers from Search Console (StoRank brief), GoatCounter, or App Store Connect that show the rule is costing downloads. Write the numbers and the change in `marketing/seo-tracking.md`, and get the owner's OK before acting on it.
-3. **The owner decides.** Owner decisions recorded since Fable (in `.agents/product-marketing.md` Learnings and `CLAUDE.md`) stand, for example three distinct pages a week instead of Fable's pause, and the owner doing all commits and PRs.
+3. **The owner decides.** Owner decisions recorded since Fable (in `.agents/product-marketing.md` Learnings and `CLAUDE.md`) stand, for example at least three distinct pages a week, highest download intent first, instead of Fable's pause, and the owner doing all commits and PRs.
 
 ## Fable's rules
 
@@ -59,8 +59,8 @@ These are the rules and priorities set by Claude Fable 5.2 (`claude-fable-5-2`).
 | 2 | Rebuild the app page's first screen | Done 2026-11-14 |
 | 3 | Analytics with App Store tap tracking; tag the Smart App Banner | Done; taps tracked per page since 2026-12-07 |
 | 4 | Earn links: AlternativeTo and app directories, Reddit, golf forums, GitHub profile | Open: none posted yet (owner, 2026-12-14); drafts ready in `marketing/backlink-drafts.md` |
-| 5 | Stop look-alike guides, merge overlaps, cut boilerplate | Done; the owner replaced the pause with three distinct pages a week |
-| 6 | QR code for desktop visitors | Done |
+| 5 | Stop look-alike guides, merge overlaps, cut boilerplate | Done; the owner replaced the pause with at least three distinct pages a week, highest intent first and at most two comparisons (2026-12-21) |
+| 6 | QR code for desktop visitors | Done on the home and app pages; adding it to guides is proposed (2026-12-21), waiting on the owner's OK |
 | 7 | Separate the home page from the app page | Done |
 | 8 | Slim the app page (help to its own page, one Siri list, pricing once) | Done |
 | 9 | Trust signals | Partly: privacy line and dates done; review quote waits on the owner's OK |

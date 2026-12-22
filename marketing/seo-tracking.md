@@ -173,9 +173,11 @@ Search Console limits indexing requests per day. Do the seven above first; if it
 
 **28 days to 2026-12-18:** 30 clicks, 4,194 impressions, average position 20.7, 100 queries in the top 10 (2026-12-14: 37, 3,794, 14.3, 114). First weekly drop in clicks. The prices guide lost 4 of the 7 (13 → 9; 1,035 → 806 impressions, position 7.7 → 8.5). The average position is pulled down by the new Stableford page (203 impressions at position 42.4).
 
-**Shipped fixes so far (windows still include pre-change days):** prices guide 6 → 9 clicks since 2026-12-01; Arccos 1 → 3 clicks since 2026-12-08; 18Birdies 1 → 1; Hole19 1 → 0; putts 1 → 0. Judge on the planned dates (about 2026-12-28 and 2027-01-04).
+**Shipped fixes so far (windows still include pre-change days):** prices guide 6 → 9 clicks since 2026-12-01; Arccos 1 → 3 clicks since 2026-12-08; 18Birdies 1 → 1; Hole19 1 → 0; putts 1 → 0. Judge them on 2027-01-04, not 2026-12-28: Google's December core update ran from Dec 2 to Dec 18 (see the audit below).
 
-**No StoRank fixes this week.** Every under-earning page but two was changed within 21 days. Club distances is at position 21, where a title change won't help much. Circles and squares (1,206 impressions, position 5.4, CTR 0.8%) is due: the new title and description were proposed to the owner on 2026-12-21 and wait for an OK.
+**No StoRank fixes this week.** Every under-earning page but two was changed within 21 days. Club distances is at position 21, where a title change won't help much. Circles and squares (1,206 impressions, 10 clicks, position 5.4, CTR 0.8%) stays as it is.
+
+**Circles and squares: held on the data (owner, 2026-12-21: follow the skills and the data).** StoRank flags it as under-earning, but only 41 of its 1,206 impressions have a visible query in the brief's top 250. 28 of those are "what circles are drawn on the score sheet at the end of a set", which reads like another sport. The page's own query, "golf scorecard circles and squares", has 4 impressions at position 4. That's too little to say which wording would win the click, and the current title already leads with the query. Re-check with the 2026-12-28 brief. Before any rewrite, look at the live results page first, as `title-tags.md` says, and change only the title and description.
 
 **GoatCounter, Dec 7 to Dec 19 (owner's export, 2026-12-21):** 34 page views and 1 App Store tap, from the pricing section of the app page (3 views). No taps from guides (27 views). Nov 15 to Dec 7 was 64 views and 7 taps. Views by type: comparison and price pages 16, app-choice pages (no account, no ads) 4, scoring basics 4, other how-to 3, home, app, and help 7. Referrers: Google 14, direct or unknown 15, the site's own prices guide 2, Bing, ChatGPT, and aocr.org 1 each. Too few to rank pages by taps; comparison and price pages still bring the most visits.
 
@@ -185,3 +187,49 @@ Search Console limits indexing requests per day. Do the seven above first; if it
 1. `https://carlos231.github.io/apps/golf-caddie/guides/penalty-area-water-hazard-score/`
 2. `https://carlos231.github.io/apps/golf-caddie/guides/unplayable-ball-score/`
 3. `https://carlos231.github.io/apps/golf-caddie/guides/do-gimmes-count-in-golf/`
+4. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-blue-tees/` (high intent: "blue tees subscription cost")
+
+**Older pages to request too (no Google impression in any snapshot since the 2026-11-30 check):**
+1. `https://carlos231.github.io/apps/golf-caddie/guides/apple-watch-golf-scorecard-without-gps/`
+2. `https://carlos231.github.io/apps/golf-caddie/guides/apple-watch-golf-workout/`
+3. `https://carlos231.github.io/apps/golf-caddie/guides/apple-watch-battery-golf-round/`
+
+## Process change, 2026-12-21: downloads, not traffic (owner decision)
+
+**Why (Search Console page data via StoRank; 28-day windows, page-level sums):**
+
+| Page type | To 2026-11-27: impressions / clicks | To 2026-12-18: impressions / clicks | Share of impressions |
+|---|---|---|---|
+| Comparison and prices | 1,207 / 9 | 1,890 / 13 | 74% → 45% |
+| App features (Watch, Siri, no account, no ads, 9 holes, Lock Screen) | 86 / 6 | 140 / 3 | 5% → 3% |
+| General golf | 292 / 2 | 2,079 / 12 | 18% → 49% |
+| Home, app, help, guides index | 40 / 0 | 111 / 2 | 2% → 3% |
+
+GoatCounter since Nov 15: about 98 page views and 8 App Store taps.
+
+**What changed:** at least three new pages a week stay (owner), but high-intent topics go first, with at most two comparisons a week so they don't become look-alikes. The weekly report leads with App Store taps and high-intent clicks. Four comparison topics were added to the backlog to keep the queue full.
+
+**Judge it** on 2027-01-18 (four weeks): App Store taps, taps per view, and clicks on comparison, price, feature, home, and app pages against this table. The 8-week indexing decision (about 2027-01-09) still applies.
+
+## Audit, 2026-12-21: are high-intent pages on track?
+
+Checked against `fable-guide.md`, the seo-audit and ai-seo skills, StoRank's four snapshots, the GoatCounter export, and `marketing/tools/`.
+
+**Not yet.** The pages are sound, but high-intent pages lost visibility, three Apple Watch guides don't show in Google, most visitors can't install from the device they're on, and Fable's two biggest levers (App Store listing, links) haven't started.
+
+| Single weeks (worked out from StoRank's overlapping 28-day windows, so approximate) | Nov 14–20 | Nov 21–27 | Nov 28–Dec 4 | Dec 5–11 | Dec 12–18 |
+|---|---|---|---|---|---|
+| Comparison and price impressions | 517 | 505 | 561 | 480 | 344 |
+| App-feature impressions | 40 | 21 | 62 | 39 | 18 |
+| General golf impressions | 28 | 219 | 686 | 568 | 606 |
+| Clicks, whole site | 10 | 4 | 15 | 8 | 3 |
+
+- **Google updates overlap almost all of this** (Google's status log, read 2026-12-21): core updates Nov 10–24 and Dec 2–18, spam update Dec 8–9. A January 2027 core update is announced without a date. Google advises waiting a full week after a core update ends before judging. First clean week: Dec 19–25. The 2027-01-04 run is the first with two clean weeks, so judge the title tests then. If the January update is running on 2027-01-18, move that review to a week after it ends.
+- **No sign the pages got worse.** For the 66 app-related searches visible in all of the last three windows, the average position held (16.1, 15.6, 15.3). Page averages fell (prices guide 7.0 → 8.5, Hole19 6.7 → 8.3), most likely because the pages now show for more searches. Only 14% of impressions name their search, so this is a partial view. No rewrites on this evidence.
+- **Improving:** the app page went from position 14.9 to 9.3 and from 7 to 40 impressions (windows ending Dec 4 and Dec 18). Pages with impressions: 19 → 27 since the 2026-11-30 check.
+- **Devices, Dec 7–19:** 26 of 34 page views weren't on an iPhone (Windows 11, macOS 8, Linux 5, Android 2; a few may be bots), and 14 of the 16 comparison and price views were on computers. The only tap came from an iPhone. Guides give computer visitors a button but no QR code.
+- **First App Store button on a phone:** 1,945 to 3,224 px down on the eight guides measured (2.3 to 3.8 screens). The inline box earned 5 of the 7 taps from Nov 15 to Dec 7, so the Blue Tees guide puts it right under the price table (1,554 px), as the prices and Arccos guides do.
+- **Passed:** `check-site.py` (0 failures), no look-alike guides (most alike pair 21%), one badge at most per page, two campaign tokens, no rating schema, every live sitemap page returns 200, AI crawlers allowed.
+- **Small, not done:** StoRank's page checks stop at 25 sitemap URLs, so they skip the newest pages (`check-site.py` covers them). The sitemap also lists Google's verification file, which is harmless.
+
+**Proposed, waiting on the owner's OK:** show the App Store QR code (Guides link) in the guide download box on computers. Phones wouldn't change. Judge by App Store Connect downloads for the Guides campaign, since scans don't reach GoatCounter.

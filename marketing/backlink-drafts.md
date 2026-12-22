@@ -19,9 +19,9 @@ Your listing's Marketing URL already points to the app page, and that is the sit
 | Support URL | `https://carlos231.github.io/apps/golf-caddie/help/` | The new help page answers support questions directly. TODO(owner): check what it points to today. |
 | Privacy Policy URL | `https://carlos231.github.io/apps/golf-caddie/privacy` | Should already be set. |
 
-Promotional text (can change any time, no review of a new version needed; 170 characters max). Draft, 153 characters:
+Promotional text (can change any time, no review of a new version needed; 170 characters max). Updated 2026-12-21, 167 characters. It follows Fable's order: simple scoring, then scoring without the phone in hand, then pay once. The live text that day still led with battery ("built to last all 18 holes on your Apple Watch"), which hasn't been a lead point since 2026-11-14.
 
-> A simple golf scorecard: tap your strokes, putts, and penalties and get back to golf. No account, no GPS, no subscription. Pro adds Apple Watch and Siri.
+> Count your strokes, putts, and penalties with a tap. Free on iPhone: no account, no GPS, no subscription. Pay once to score from Apple Watch, Siri, or the Lock Screen.
 
 ## 2. Reddit (r/golf, r/AppleWatch)
 
@@ -81,7 +81,9 @@ TODO(owner): check Product Hunt's current field limits and launch guidelines bef
 
 ## 5. Directories (AlternativeTo, SaaSHub, Indie Hackers, Uneed)
 
-TODO(owner): confirm each one still lists iOS apps for free before spending time on it. On AlternativeTo and SaaSHub, list Golf Caddie as an alternative to 18Birdies, Golfshot, TheGrint, Arccos, and Hole19: those pages are where golfers looking to switch land.
+TODO(owner): confirm SaaSHub, Indie Hackers, and Uneed still list iOS apps for free before spending time on them.
+
+**AlternativeTo (checked by web search 2026-12-21; the site blocks automated visits):** sign in, open the user menu at the top right, and choose "Suggest new application". A moderator approves it. Then suggest Golf Caddie as an alternative on the golf pages it has: [Golfshot](https://alternativeto.net/software/golfshot/), [mScorecard](https://alternativeto.net/software/mscorecard/about/), [Scorecard Golf](https://alternativeto.net/software/scorecard-golf/), and [Easy Scorecard](https://alternativeto.net/software/easy-scorecard/). No page turned up for 18Birdies, TheGrint, Hole19, Arccos, SwingU, or Golf Pad; search for them once signed in. Use the full name, "Golf Caddie - Simple Scorecard", because other apps share the short one.
 
 **Short description (133 characters):**
 
