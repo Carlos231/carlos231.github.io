@@ -29,7 +29,7 @@ faq:
   - q: "How long can I look for a lost ball?"
     a: "Three minutes from when you or your caddie start searching (Rule 18.2a). After that the ball is lost, even if you find it a moment later."
   - q: "Can I use the two-stroke drop in any round?"
-    a: "Only where the course or Committee has adopted Model Local Rule E-5. It's meant for casual and club play, not elite competitions. It can't be used for an unplayable ball or for a ball known or virtually certain to be in a penalty area."
+    a: "Only where the course or Committee has adopted Model Local Rule E-5. It's meant for casual and club play, not elite competitions. It can't be used for an [unplayable ball](/apps/golf-caddie/guides/unplayable-ball-score/) or for a ball known or virtually certain to be in a penalty area."
   - q: "Is a ball in a water hazard the same as a lost ball?"
     a: "No. If it's known or virtually certain the ball is in a penalty area, such as water marked with red or yellow stakes, you take penalty area relief under Rule 17 instead, which also costs one stroke but has different options."
 
@@ -49,7 +49,7 @@ cta_heading: "Count the penalty strokes on every hole"
 
 One penalty stroke, and you play again from where you hit the lost ball. That's stroke and distance, the standard rule for a ball that's lost or out of bounds ([Rule 18.2b](https://www.randa.org/rog/the-rules-of-golf/rule-18)). If your tee shot is lost, you tee off again, and that next shot is your third stroke on the hole.
 
-A ball is lost if it isn't found within three minutes of starting to search. Out of bounds means the ball has come to rest beyond the course boundary, usually marked with white stakes or lines. Both get the same penalty under the standard rule. A ball in water marked as a penalty area is different: that's Rule 17, covered in [how to keep score in golf](/apps/golf-caddie/guides/how-to-keep-score-in-golf/).
+A ball is lost if it isn't found within three minutes of starting to search. Out of bounds means the ball has come to rest beyond the course boundary, usually marked with white stakes or lines. Both get the same penalty under the standard rule. A ball in water marked as a penalty area is different: that's Rule 17, covered in [how to score a ball in the water](/apps/golf-caddie/guides/penalty-area-water-hazard-score/).
 
 {% include download-cta.html text="Count strokes, putts, and penalty strokes on every hole, so the card adds up." %}
 

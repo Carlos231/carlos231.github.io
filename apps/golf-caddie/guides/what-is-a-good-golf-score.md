@@ -81,7 +81,7 @@ That's why a 14.0 doesn't mean "always shoots 86." Your Index comes from the low
 
 ## What's a good score for a beginner?
 
-Breaking 100 for 18 holes, then 90. On a par-72 course, 99 is about one and a half over par a hole: a mix of bogeys and double bogeys. Most beginners get there by cutting the big numbers, the triple bogeys and penalty strokes, rather than by making more pars.
+Breaking 100 for 18 holes, then 90. On a par-72 course, 99 is about one and a half over par a hole: a mix of bogeys and double bogeys. Most beginners get there by cutting the big numbers, the triple bogeys and [penalty strokes](/apps/golf-caddie/guides/unplayable-ball-score/), rather than by making more pars.
 
 For nine holes, halve the targets: breaking 50, then 45. Keep track of more than the total. Counting putts and penalty strokes on each hole shows where the shots go, which is the fastest way to bring the average down. [How to keep score in golf](/apps/golf-caddie/guides/how-to-keep-score-in-golf/) covers what counts as a stroke and how to mark penalties.
 

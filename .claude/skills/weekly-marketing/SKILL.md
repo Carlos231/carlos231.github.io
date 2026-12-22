@@ -1,15 +1,15 @@
 ---
 name: weekly-marketing
-description: "Weekly marketing run for the Golf Caddie website. Use when the user says 'weekly marketing', 'run the weekly', 'this week's content', 'next week's posts', or asks to refill the content backlog, draft the next guides, and write the week's social posts. Reviews the latest SEO check results, refills content-backlog.md, drafts 2–3 guide pages, drafts 7 days of social posts in social/week-NN.md, and hands the changes over for the owner to commit and open a pull request. Never commits, pushes, or merges."
+description: "Weekly marketing run for the Golf Caddie website. Use when the user says 'weekly marketing', 'run the weekly', 'this week's content', 'next week's posts', or asks to refill the content backlog, draft the next guides, and write the week's social posts. Reviews the latest SEO check results, refills content-backlog.md, drafts at least 3 guide pages, drafts 7 days of social posts in social/week-NN.md, and hands the changes over for the owner to commit and open a pull request. Never commits, pushes, or merges."
 metadata:
   version: 1.0.0
 ---
 
 # Weekly Marketing Run
 
-One pass per week: check site health, keep the backlog full, ship 2–3 genuinely useful pages, and draft a week of social posts that promote them. Everything lands in the working tree for the owner to commit and open as one pull request. You never commit, push, or merge.
+One pass per week: check site health, measure what sends golfers to the App Store, ship at least 3 distinct pages with the highest-intent topics first, and move the listing and link work forward. Everything lands in the working tree for the owner to commit and open as one pull request. You never commit, push, or merge.
 
-Budget: aim to finish in one session. Quality beats volume. If only one page meets the bar this week, ship one.
+**Goal (owner decision 2026-12-21): App Store downloads, not traffic.** Judge the run on App Store taps, taps per page view, and clicks on high-intent pages. Impressions and total clicks are context, never the headline.
 
 ## Before you start
 
@@ -35,8 +35,14 @@ Then:
 2. Follow StoRank's `seo-weekly` skill (`../storank/.claude/skills/seo-weekly/SKILL.md`) with that brief: at most ~8 small fixes in this repo, each logged with `seo-log --pending`, and its report in `../storank/reports/`. Don't run git in `../storank`. Fable's guide limits it: skip any page changed in the last 21 days (check `git log -1 --format=%cs -- <file>` and `last_modified_at`), and list rewrites of live copy as before → after proposals for the owner's OK instead of making them.
 3. Record the totals and anything held in `marketing/seo-tracking.md`, and use the brief's queries when re-scoring the backlog in Step 2.
 
+**Intent scorecard**, every run, at the top of the report and in `marketing/seo-tracking.md`:
+- App Store taps and taps per page view since the last GoatCounter export, by page type.
+- Clicks and impressions by page type from the StoRank snapshot, with each type's share: comparison and price pages; app-feature pages; home, app, and help; general golf. Compare with the 2026-12-21 row.
+- If high-intent pages lose share or clicks two runs in a row, say so first and give this week's pages to high-intent topics first.
+
 **Fable checkpoints** (`marketing/fable-guide.md`), every run:
 - **Downloads first.** Ask the owner for a fresh GoatCounter export (saved outside the repo) if the last one in `seo-tracking.md` is more than two weeks old, and rank pages and page types by App Store taps per view (event names `app-store-<placement><page url>`). Taps outrank impressions when re-scoring the backlog.
+- **Google updates.** Before judging any page, read Google's log (`https://status.search.google.com/incidents.json`). If a core update ran inside the window, say so, and don't judge or rewrite a page on that data until a full week after the update ends (Google's own advice). Recent ones: Nov 10 to 24 and Dec 2 to 18, 2026; another is announced for January 2027.
 - **Top fixes still open.** Check the status table in `fable-guide.md`. Remind the owner of any open item ranked above site work (the App Store listing; one backlink a week) and update the table with what they say.
 - **8-week decision (about 2027-01-09).** On the first run after that date, compare indexed pages with the 2026-11-30 count (18 of 24). If it hasn't grown, Fable's rule is to stop editing pages and put the effort into links: say so and skip Step 3.
 - **Held items.** Re-propose anything `seo-tracking.md` lists as held once its 3–4 weeks have passed (for example the circles-and-squares title, around 2026-12-22).
@@ -45,7 +51,7 @@ Then:
 
 Use the **content-strategy** skill (and the **competitors** skill for any "vs" or "alternatives" topic).
 
-- Keep **at least 10 open topics**. Mark topics that shipped as `published` with their URL, and keep the table in the order set by the **Order rule** at the top of `content-backlog.md` (customer-facing Commercial/Comparison topics first, then informational; published rows at the bottom). New topics go into their group by score.
+- Keep **at least 10 open topics**, with at least 4 of them high-intent (Commercial, Comparison, or a feature only an app can answer). Mark topics that shipped as `published` with their URL, and keep the table in the order set by the **Order rule** at the top of `content-backlog.md` (customer-facing Commercial/Comparison topics first, then informational; published rows at the bottom). New topics go into their group by score.
 - If `content-backlog.md` doesn't exist yet, create it with the table below.
 - Each topic needs a target query, search intent, a one-line angle, and a priority score (content-strategy weights: customer impact 40%, content-market fit 30%, search potential 20%, resources 10%).
 - Take ideas from: `marketing/ai-visibility.md` prompts where we're absent, Lighthouse/lychee issues, objections and Learnings in the product-marketing doc, and questions golfers really ask (search `site:reddit.com` threads in r/golf and r/AppleWatch).
@@ -60,9 +66,9 @@ Backlog table format:
 | 1 | ... | ... | Informational / Commercial / Comparison | ... | 8.2 | open / drafted / published | /apps/golf-caddie/guides/<slug>/ |
 ```
 
-## Step 3: Draft the next 2–3 pages
+## Step 3: Draft at least 3 pages
 
-Take the top 2–3 `open` topics and write each as a guide. Three is the ceiling: each page must answer a search no existing page answers, and look and read unlike its neighbours. If only one topic clears that bar, ship one.
+Draft **at least 3 pages a week** (owner decision 2026-12-21), taken from the top of the backlog: high-intent topics first, general golf topics to fill the rest. At most 2 comparisons in one week, so the set doesn't turn into look-alikes (Fable's guide). Each page must answer a search no existing page answers, and look and read unlike its neighbours. If a topic fails that, swap in the next one instead of shipping a near-duplicate. Every run also moves Fable's two open items: the App Store listing and this week's link (name one place from `marketing/backlink-drafts.md` and hand over text ready to paste).
 
 Before writing, check the **keyword map** in `content-backlog.md`. The home page owns the stroke and putt counter searches, the app page owns "simple golf scorecard app" and "golf scorecard app for Apple Watch", and each guide owns its own query. If a topic overlaps an existing page, improve that page instead (and use `redirect_from:` if you merge two).
 

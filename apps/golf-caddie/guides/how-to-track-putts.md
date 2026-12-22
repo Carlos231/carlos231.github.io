@@ -17,7 +17,7 @@ faq:
   - q: "Does a tap-in count as a putt?"
     a: "Yes. Every stroke on the green counts as a putt, including a two-inch tap-in. In stroke play under the Rules of Golf you have to hole out on every hole, so the tap-in also counts toward your score."
   - q: "What about a conceded putt or a gimme?"
-    a: "In match play an opponent can concede your putt, and you don't make that stroke. In stroke play there are no concessions: you hole out (see [Rule 3.3](https://www.randa.org/rog/the-rules-of-golf/rule-3)). If your casual group allows gimmes, add the putt you would have taken, so your putting numbers stay honest."
+    a: "In match play an opponent can concede your putt, and you don't make that stroke. In stroke play there are no concessions: you hole out (see [Rule 3.3](https://www.randa.org/rog/the-rules-of-golf/rule-3)). If your casual group [allows gimmes](/apps/golf-caddie/guides/do-gimmes-count-in-golf/), add the putt you would have taken, so your putting numbers stay honest."
   - q: "Should I count a putt from the fringe?"
     a: "Count it as a stroke, not a putt. The usual convention in golf stats is that a putt is a stroke made while the ball is on the putting green. Whatever you choose, use the same rule every round, or your numbers won't compare."
   - q: "Is it worth tracking first-putt distance?"

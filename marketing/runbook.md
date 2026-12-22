@@ -46,9 +46,10 @@ The commit hook says "v<version> is live on the App Store" once it's time. Last 
 - **Before it ships** (optional, so the site is ready): **"Prepare the site for v1.6 with these release notes: …"**. New features are added hidden (`since: "1.6"`, `upcoming_version: "1.6"`) and can merge right away.
 - **When it's live:** **"v1.6 is live, run release-update"** for the flip, then **After every merge**.
 
-## Current focus (set 2026-11-16)
+## Current focus (set 2026-12-21)
 
-- New pages are back on: up to three a week, ranked by download intent in [content-backlog.md](../content-backlog.md), each built from the guide template and checked with [marketing/tools/](tools/README.md).
+- Goal: App Store downloads, not clicks (owner, 2026-12-21). At least three new pages a week, highest download intent first, ranked in [content-backlog.md](../content-backlog.md) and checked with [marketing/tools/](tools/README.md).
+- Your two highest-value jobs: the App Store listing (the promotional text can change without an app update) and one link a week.
 - Each week: post or reply once from [backlink-drafts.md](backlink-drafts.md), and note it in [seo-tracking.md](seo-tracking.md).
 - Every two weeks: run the checks in seo-tracking.md ("After the landing redesign"). First check done 2026-11-30. Claude now pulls Search Console itself during "Run the weekly", through StoRank (`../storank`, `seo-collect` and `seo-brief`), so you only paste GoatCounter numbers.
 - Social posts stay off until you decide to start posting.
@@ -56,7 +57,7 @@ The commit hook says "v<version> is live on the App Store" once it's time. Last 
 
 ## Weekly (pick a day, e.g. Monday, about 30–45 minutes of your time)
 
-1. **"Run the weekly"**. Claude reviews the SEO check results, refills [content-backlog.md](../content-backlog.md), drafts up to 3 guides on the branch you created, builds and screenshots them, and leaves the changes for you with suggested commits and the PR text. You commit, push, and open the PR, then tell Claude the PR link so StoRank can track its SEO fixes. Social posts are skipped until you start posting.
+1. **"Run the weekly"**. Claude reviews the SEO check results, refills [content-backlog.md](../content-backlog.md), reports App Store taps by page type, drafts at least 3 guides on the branch you created, builds and screenshots them, and leaves the changes for you with suggested commits and the PR text. You commit, push, and open the PR, then tell Claude the PR link so StoRank can track its SEO fixes. Social posts are skipped until you start posting.
 2. Review the pull request: facts, competitor claims, and whether it sounds like you. Ask for changes or edit directly.
 3. Merge → **After every merge**.
 4. Post one social post a day from `social/week-NN.md` (X, Threads, Instagram/TikTok). Film the video hook when it's a good golf day. Reply to comments.
