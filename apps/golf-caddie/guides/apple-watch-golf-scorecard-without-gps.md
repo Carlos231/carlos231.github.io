@@ -90,7 +90,7 @@ Open the app, add strokes, putts, and penalties with the + and – buttons, then
 A round in Golf Caddie, step by step:
 
 1. **Start a round.** Use Quick Start on the Watch or iPhone: [Front 9, Back 9](/apps/golf-caddie/guides/golf-scorecard-app-9-holes/), or 18 holes, every hole set to par 4. Or start on the iPhone with the course name and your own pars.
-2. **Score each shot.** Tap + under strokes for each shot before the green, then + under putts once you're on it. Add a penalty for a lost ball, out of bounds, or water.
+2. **Score each shot.** Tap + under strokes for each shot before the green, then + under putts once you're on it. Add a penalty for a lost ball, out of bounds, or [water](/apps/golf-caddie/guides/penalty-area-water-hazard-score/).
 3. **Move on.** Swipe left or right to change holes. After your first putt, strokes lock so a stray tap can't change them.
 4. **Check your clubs.** Your club distances are in the totals row on the Watch.
 5. **Finish.** End the round on the last hole (on the Watch, the page after it). The iPhone has the full scorecard and a [shareable card view](/apps/golf-caddie/guides/golf-scorecard-circles-and-squares/).

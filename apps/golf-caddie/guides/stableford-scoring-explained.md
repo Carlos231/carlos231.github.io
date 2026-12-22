@@ -55,7 +55,7 @@ cta_heading: "Keep the strokes. Work out the points later."
 
 Stableford scoring compares your score on each hole with a fixed target, usually par, and gives you points. Par is worth 2, each stroke under par adds a point, and a bogey is worth 1. Anything worse than a bogey scores 0. You add the points up, and the highest total wins.
 
-The full table is in the Rules of Golf, [Rule 21.1b](https://www.randa.org/rog/the-rules-of-golf/rule-21), and it's at the top of this page. The point of the format is that a disaster hole costs you at most the 2 points par would have earned, not a pile of strokes. You can pick up and move on.
+The full table is in the Rules of Golf, [Rule 21.1b](https://www.randa.org/rog/the-rules-of-golf/rule-21), and it's at the top of this page. The point of the format is that a disaster hole costs you at most the 2 points par would have earned, not a pile of strokes. You can [pick up](/apps/golf-caddie/guides/do-gimmes-count-in-golf/) and move on.
 
 {% include download-cta.html text="Count your strokes hole by hole, then turn them into Stableford points." %}
 

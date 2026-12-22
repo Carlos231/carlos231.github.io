@@ -168,3 +168,20 @@ Search Console limits indexing requests per day. Do the seven above first; if it
 **New pages (request indexing once after deploy):**
 1. `https://carlos231.github.io/apps/golf-caddie/guides/golf-caddie-vs-golf-gamebook/`
 2. `https://carlos231.github.io/apps/golf-caddie/guides/lost-ball-out-of-bounds-score/`
+
+## Weekly check, 2026-12-21 (StoRank brief and GoatCounter)
+
+**28 days to 2026-12-18:** 30 clicks, 4,194 impressions, average position 20.7, 100 queries in the top 10 (2026-12-14: 37, 3,794, 14.3, 114). First weekly drop in clicks. The prices guide lost 4 of the 7 (13 → 9; 1,035 → 806 impressions, position 7.7 → 8.5). The average position is pulled down by the new Stableford page (203 impressions at position 42.4).
+
+**Shipped fixes so far (windows still include pre-change days):** prices guide 6 → 9 clicks since 2026-12-01; Arccos 1 → 3 clicks since 2026-12-08; 18Birdies 1 → 1; Hole19 1 → 0; putts 1 → 0. Judge on the planned dates (about 2026-12-28 and 2027-01-04).
+
+**No StoRank fixes this week.** Every under-earning page but two was changed within 21 days. Club distances is at position 21, where a title change won't help much. Circles and squares (1,206 impressions, position 5.4, CTR 0.8%) is due: the new title and description were proposed to the owner on 2026-12-21 and wait for an OK.
+
+**GoatCounter, Dec 7 to Dec 19 (owner's export, 2026-12-21):** 34 page views and 1 App Store tap, from the pricing section of the app page (3 views). No taps from guides (27 views). Nov 15 to Dec 7 was 64 views and 7 taps. Views by type: comparison and price pages 16, app-choice pages (no account, no ads) 4, scoring basics 4, other how-to 3, home, app, and help 7. Referrers: Google 14, direct or unknown 15, the site's own prices guide 2, Bing, ChatGPT, and aocr.org 1 each. Too few to rank pages by taps; comparison and price pages still bring the most visits.
+
+**SEO checks (2026-12-21):** passed. Lighthouse SEO 100 and accessibility 100 on all three pages; performance 94 to 100 (home 96 → 94); best practices 79 to 82, unchanged.
+
+**New pages (request indexing once after deploy):**
+1. `https://carlos231.github.io/apps/golf-caddie/guides/penalty-area-water-hazard-score/`
+2. `https://carlos231.github.io/apps/golf-caddie/guides/unplayable-ball-score/`
+3. `https://carlos231.github.io/apps/golf-caddie/guides/do-gimmes-count-in-golf/`

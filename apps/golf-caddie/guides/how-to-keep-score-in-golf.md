@@ -58,7 +58,7 @@ A stroke is any forward swing you make to hit the ball, whether you hit it well,
 A few cases golfers often ask about:
 
 - **A whiff.** You swung to hit the ball and missed. It counts as a stroke.
-- **A tap-in.** Even a two-inch putt is a stroke and goes on the card.
+- **A tap-in.** Even a two-inch putt is a stroke and goes on the card, and so does [a gimme](/apps/golf-caddie/guides/do-gimmes-count-in-golf/).
 - **A practice swing that bumps the ball.** Not a stroke, because you weren't trying to hit it. But moving your ball in play usually costs one penalty stroke, and you put it back ([Rule 9.4](https://www.randa.org/rog/the-rules-of-golf/rule-9)). On the tee before your first shot there's no penalty: just re-tee.
 
 ## How do penalty strokes work?
@@ -69,8 +69,8 @@ Penalty strokes are added to your score when a rule costs you, most often for a 
 |---|---|---|---|
 | Ball lost (not found within 3 minutes) | 1 stroke | Play again from where you hit the previous shot | [Rule 18](https://www.randa.org/rog/the-rules-of-golf/rule-18) |
 | Ball out of bounds | 1 stroke | Play again from where you hit the previous shot | [Rule 18](https://www.randa.org/rog/the-rules-of-golf/rule-18) |
-| Ball in a penalty area (water, red or yellow stakes) | 1 stroke | Take relief using one of the options in the rule | [Rule 17](https://www.randa.org/rog/the-rules-of-golf/rule-17) |
-| Ball unplayable (you choose not to play it) | 1 stroke | Take relief using one of the options in the rule | [Rule 19](https://www.randa.org/rog/the-rules-of-golf/rule-19) |
+| Ball in a [penalty area](/apps/golf-caddie/guides/penalty-area-water-hazard-score/) (water, red or yellow stakes) | 1 stroke | Take relief using one of the options in the rule | [Rule 17](https://www.randa.org/rog/the-rules-of-golf/rule-17) |
+| [Ball unplayable](/apps/golf-caddie/guides/unplayable-ball-score/) (you choose not to play it) | 1 stroke | Take relief using one of the options in the rule | [Rule 19](https://www.randa.org/rog/the-rules-of-golf/rule-19) |
 
 Lost ball and out of bounds are often called **stroke and distance**: you add a penalty stroke *and* lose the distance of the shot, because you replay it. That's why a tee shot out of bounds means you're hitting your third shot from the tee.
 
