@@ -19,7 +19,7 @@ Your listing's Marketing URL already points to the app page, and that is the sit
 | Support URL | `https://carlos231.github.io/apps/golf-caddie/help/` | The new help page answers support questions directly. TODO(owner): check what it points to today. |
 | Privacy Policy URL | `https://carlos231.github.io/apps/golf-caddie/privacy` | Should already be set. |
 
-Promotional text (can change any time, no review of a new version needed; 170 characters max). Updated 2026-12-21, 167 characters. It follows Fable's order: simple scoring, then scoring without the phone in hand, then pay once. The live text that day still led with battery ("built to last all 18 holes on your Apple Watch"), which hasn't been a lead point since 2026-11-14.
+Promotional text (can change any time, no review of a new version needed; 170 characters max). Updated 2026-12-21, 167 characters. It follows Fable's order: simple scoring, then scoring without the phone in hand, then pay once. The live text that day still led with battery ("built to last all 18 holes on your Apple Watch"), which hasn't been a lead point since 2026-11-14 (still live on 2026-12-28).
 
 > Count your strokes, putts, and penalties with a tap. Free on iPhone: no account, no GPS, no subscription. Pay once to score from Apple Watch, Siri, or the Lock Screen.
 
@@ -101,6 +101,6 @@ TODO(owner): confirm SaaSHub, Indie Hackers, and Uneed still list iOS apps for f
 
 ## 6. Places that cost nothing and take five minutes
 
-- Your GitHub profile README and the repo's "About" website field: link `https://carlos231.github.io/`.
+- The repo's "About" website field on GitHub: set it to `https://carlos231.github.io/` (still empty on 2026-12-28; open the repo, click the gear next to About). Your GitHub profile and its README already link to the site.
 - Your personal social bios: same link.
 - The app's Settings or About screen, in the next release: a "Guides and help" link to `/apps/golf-caddie/help/`.

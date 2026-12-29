@@ -51,16 +51,16 @@ These are the rules and priorities set by Claude Fable 5.2 (`claude-fable-5-2`).
 - Build, check (`check-site.py`, 0 failures), and screenshot every new or changed page at phone and desktop widths before handing it over.
 - Show the owner before → after for any live copy before rewriting it.
 
-## Status of Fable's top 10 fixes (updated 2026-12-14)
+## Status of Fable's top 10 fixes (updated 2026-12-28)
 
 | # | Fix | Status |
 |---|---|---|
-| 1 | App Store listing work (promotional text, keywords, screenshot order, later a preview video) | Open: owner reports not started (2026-12-14) |
+| 1 | App Store listing work (promotional text, keywords, screenshot order, later a preview video) | Open: owner reports not started (2026-12-28). The new promotional text is ready to paste in `marketing/backlink-drafts.md` §1 |
 | 2 | Rebuild the app page's first screen | Done 2026-11-14 |
 | 3 | Analytics with App Store tap tracking; tag the Smart App Banner | Done; taps tracked per page since 2026-12-07 |
-| 4 | Earn links: AlternativeTo and app directories, Reddit, golf forums, GitHub profile | Open: none posted yet (owner, 2026-12-14); drafts ready in `marketing/backlink-drafts.md` |
+| 4 | Earn links: AlternativeTo and app directories, Reddit, golf forums, GitHub profile | Open: none posted yet (owner, 2026-12-28); start with AlternativeTo, ready to paste in `marketing/backlink-drafts.md` §5 |
 | 5 | Stop look-alike guides, merge overlaps, cut boilerplate | Done; the owner replaced the pause with at least three distinct pages a week, highest intent first and at most two comparisons (2026-12-21) |
-| 6 | QR code for desktop visitors | Done on the home and app pages; adding it to guides is proposed (2026-12-21), waiting on the owner's OK |
+| 6 | QR code for desktop visitors | Done on the home and app pages; not on guides for now (owner, 2026-12-28) |
 | 7 | Separate the home page from the app page | Done |
 | 8 | Slim the app page (help to its own page, one Siri list, pricing once) | Done |
 | 9 | Trust signals | Partly: privacy line and dates done; review quote waits on the owner's OK |
