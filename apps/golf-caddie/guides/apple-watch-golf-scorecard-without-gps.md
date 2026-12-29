@@ -115,7 +115,7 @@ You don't need a cellular Apple Watch or a signal on the course.
 
 ## Does a scorecard-only app work without cell signal?
 
-Yes. Scoring doesn't need the internet: there's no course data to download and nothing to look up mid-round. Golf Caddie keeps your Watch and iPhone in sync over Bluetooth, so poor reception on the course doesn't matter. Your rounds are saved to iCloud whenever you're back online.
+Yes. Scoring doesn't need the internet: there's no course data to download and nothing to look up mid-round. Golf Caddie keeps your Watch and iPhone in sync over Bluetooth, so poor reception on the course doesn't matter. Your rounds are saved to iCloud whenever you're back online. GPS apps can work offline too, if you prepare: see [how to keep score with no signal](/apps/golf-caddie/guides/offline-golf-scorecard-app/).
 
 ## How much does it cost to score golf on an Apple Watch?
 

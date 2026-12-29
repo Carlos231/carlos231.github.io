@@ -60,9 +60,9 @@ Most popular golf apps are built around online services: handicap posting, frien
 
 An account can be worth it if you want:
 
-- **An official handicap.** Posting scores usually goes through a golf association or a handicap app tied to one.
+- **An official handicap.** Posting scores usually goes through a golf association or a handicap app tied to one. See [what the GHIN app costs](/apps/golf-caddie/guides/ghin-app-cost/).
 - **Social features.** Sharing rounds with friends, leagues, and leaderboards.
-- **Course data.** GPS yardages and hole maps that load from the company's database.
+- **Course data.** GPS yardages and hole maps that load from the company's database. That's also why GPS apps [want a connection before you tee off](/apps/golf-caddie/guides/offline-golf-scorecard-app/).
 
 ## Where are your scores stored without an account?
 

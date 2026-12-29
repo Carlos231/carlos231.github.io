@@ -18,6 +18,7 @@ developer_bio: a solo developer who plays golf  # App Store: "Made by a solo dev
 support_email: carlosbuilds@icloud.com
 category: Sports
 min_ios: "17.6"
+min_watchos: "10.6"  # Apple Watch app; App Store listing, checked 2026-12-28
 
 urls:
   page: /apps/golf-caddie/

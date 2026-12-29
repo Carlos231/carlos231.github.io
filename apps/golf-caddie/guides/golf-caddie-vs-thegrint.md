@@ -16,7 +16,7 @@ answer: >-
 
 faq:
   - q: "Does TheGrint give you an official handicap?"
-    a: "In the US, TheGrint says its Free and Pro plans [don't include an official handicap on their own](https://thegrint.com/features/free-vs-pro). You can link a Handicap ID you already have or buy one in the app, at a price set by your local Allied Golf Association. Outside the US, TheGrint offers a GHAP handicap, included with Pro. Golf Caddie doesn't calculate handicaps."
+    a: "In the US, TheGrint says its Free and Pro plans [don't include an official handicap on their own](https://thegrint.com/features/free-vs-pro). You can link a Handicap ID you already have or buy one in the app, at [a price set by your local Allied Golf Association](/apps/golf-caddie/guides/ghin-app-cost/). Outside the US, TheGrint offers a GHAP handicap, included with Pro. Golf Caddie doesn't calculate handicaps."
   - q: "Is TheGrint Pro a subscription?"
     a: "Yes. As of November 2026, TheGrint lists Pro at $59.99 a year with a 7-day free trial, and says monthly prices vary by country. Golf Caddie Pro is a single in-app purchase that never renews."
   - q: "Does Golf Caddie have GPS yardages?"
