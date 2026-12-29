@@ -62,7 +62,7 @@ If your course only has nine holes, use Front 9. If you start on the 10th tee be
 
 ## How do you start a 9-hole round?
 
-Open the app and tap Front 9 or Back 9 in Quick Start. That's the fastest way, and it works with no course details. If you want the course name and the right pars from the first tee, start a round, enter the name, choose 9 holes, and set the pars.
+Open the app and tap Front 9 or Back 9 in Quick Start. That's the fastest way, and it works with no course details and [no signal](/apps/golf-caddie/guides/offline-golf-scorecard-app/). If you want the course name and the right pars from the first tee, start a round, enter the name, choose 9 holes, and set the pars.
 
 Four ways to start, all scoring the same round:
 
@@ -92,6 +92,6 @@ In {{ gc.short_name }}, the running score vs par updates after every hole, so yo
 
 ## Do 9-hole scores count toward a handicap?
 
-They can. Under the [Rules of Handicapping (Rule 2.1)](https://www.randa.org/en/roh/the-rules-of-handicapping/rule-2), a score is acceptable when the round is played "over at least the minimum number of holes required for either a 9-hole or an 18-hole score." Your national association sets the details, and scores are posted through your club or association.
+They can. Under the [Rules of Handicapping (Rule 2.1)](https://www.randa.org/en/roh/the-rules-of-handicapping/rule-2), a score is acceptable when the round is played "over at least the minimum number of holes required for either a 9-hole or an 18-hole score." Your national association sets the details, and scores are posted through your club or association. In the US, that's often the GHIN app: see [what GHIN costs](/apps/golf-caddie/guides/ghin-app-cost/).
 
 {{ gc.short_name }} doesn't calculate or post handicaps. It keeps the hole-by-hole record, which you can read off the round summary when you post your score, or [export as a spreadsheet](/apps/golf-caddie/guides/export-golf-scores-spreadsheet/) for your own records.

@@ -68,7 +68,7 @@ If you forget to start Apple's workout on the first tee, the round is only partl
 Open Settings on your iPhone and choose a Workout Tracking option: Off, Save Summary, or Full Session. It's off until you turn it on, and your Apple Watch follows whatever you pick on the iPhone. The first time you use Full Session, your watch asks permission to save workouts to Health.
 
 - **Save Summary** writes a Golf workout to Health when the round ends, whether you end it on your iPhone or your Apple Watch. It's free.
-- **Full Session** runs a live workout on Apple Watch while your round is active, tracking heart rate, calories, and steps. If you start the round on your iPhone, it opens the watch app to begin the workout. It needs Pro.
+- **Full Session** runs a live workout on Apple Watch while your round is active, tracking heart rate, calories, and steps. If you start the round on your iPhone, it opens the watch app to begin the workout. It needs Pro and [an Apple Watch that can run the app](/apps/golf-caddie/guides/golf-app-apple-watch-se/).
 - **Off** keeps rounds out of Health completely.
 
 Full Session runs the heart rate sensor for the whole round. Before you pick it, read [Apple Watch battery for 18 holes](/apps/golf-caddie/guides/apple-watch-battery-golf-round/).

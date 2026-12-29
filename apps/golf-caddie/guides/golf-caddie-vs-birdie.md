@@ -67,7 +67,7 @@ So if you score only yourself on your iPhone, {{ gc.short_name }} costs nothing.
 
 ## Which is better for scoring on Apple Watch?
 
-Both have an Apple Watch app, so it comes down to how you like to enter scores. Birdie's website says its watch app lets you score from your wrist and is included. {{ gc.short_name }}'s watch app scores strokes, putts, and penalties and syncs with your iPhone, and Pro also lets you score by voice or from the Lock Screen.
+Both have an Apple Watch app, and [both run on every Apple Watch SE](/apps/golf-caddie/guides/golf-app-apple-watch-se/), so it comes down to how you like to enter scores. Birdie's website says its watch app lets you score from your wrist and is included. {{ gc.short_name }}'s watch app scores strokes, putts, and penalties and syncs with your iPhone, and Pro also lets you score by voice or from the Lock Screen.
 
 That's where the two differ most for a golfer scoring alone. With {{ gc.short_name }} you can leave the phone in the bag and tap the watch, say "Add a stroke in {{ gc.short_name }}" to Siri, or tap the Live Activity on your iPhone without unlocking it. The phrases are in [keep score in golf with Siri](/apps/golf-caddie/guides/keep-score-in-golf-with-siri/), and the Lock Screen controls in [keep golf score from your iPhone Lock Screen](/apps/golf-caddie/guides/golf-scorecard-lock-screen/).
 
